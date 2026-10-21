@@ -136,6 +136,698 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C_Polarized_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_Small_0_1"
+				(rectangle
+					(start -1.524 0.6858)
+					(end 1.524 0.3048)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.524 -0.3048)
+					(end 1.524 -0.6858)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.524) (xy -0.762 1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.27) (xy -1.016 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Polarized_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.8542)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 1.8542)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_Schottky_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at -1.27 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "D_Schottky_Small"
+				(at -7.112 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Schottky diode, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Schottky_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0.762) (xy -1.27 1.016) (xy -0.762 1.016) (xy -0.762 -1.016) (xy -0.254 -1.016) (xy -0.254 -0.762)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.016) (xy -0.762 0) (xy 0.762 1.016) (xy 0.762 -1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_Small_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.778)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.778)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at -1.27 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "D_Small"
+				(at -3.81 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Diode, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Small_0_1"
+				(polyline
+					(pts
+						(xy -0.762 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 -1.016) (xy -0.762 1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.016) (xy -0.762 0) (xy 0.762 1.016) (xy 0.762 -1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Small_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.778)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.778)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:L"
 			(pin_numbers
 				(hide yes)
@@ -297,6 +989,147 @@
 					(at 0 -3.81 90)
 					(length 1.27)
 					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "Value" "R_Small"
+				(at 1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Small_0_1"
+				(rectangle
+					(start -0.762 1.778)
+					(end 0.762 -1.778)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 0.762)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.762)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -587,654 +1420,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LibreSolar:C"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C"
-				(at 0.635 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0.635 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Unpolarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C? C_????_* C_???? SMD*_c Capacitor*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_0_1"
-				(polyline
-					(pts
-						(xy -1.524 0.508) (xy 0 0.508) (xy 1.524 0.508)
-					)
-					(stroke
-						(width 0.3048)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
-					)
-					(stroke
-						(width 0.3302)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 1.905)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "LibreSolar:CP"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "LibreSolar_CP"
-				(at 0.635 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.635 -5.715 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0.635 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CP* C_Axial* C_Radial* TantalC* C*elec c_elec* SMD*_Pol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "CP_0_0"
-				(polyline
-					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
-					)
-					(stroke
-						(width 0.3048)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
-					)
-					(stroke
-						(width 0.3048)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "CP_0_1"
-				(polyline
-					(pts
-						(xy -1.524 1.524) (xy -0.508 1.524)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 1.016) (xy -1.016 2.032)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "CP_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "LibreSolar:D"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -2.54 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Diode_* D-Pak_TO252AA *SingleDiode *SingleDiode* *_Diode_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_0_1"
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 -1.27) (xy -1.016 1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy -1.016 0) (xy 1.27 1.27) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_1_1"
-				(pin passive line
-					(at -2.54 0 0)
-					(length 1.27)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 1.27)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "LibreSolar:D_Schottky"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_Schottky"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Diode Schottky"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Diode_* D-Pak_TO252AA *SingleDiode *SingleDiode* *_Diode_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_Schottky_0_1"
-				(polyline
-					(pts
-						(xy -1.016 1.27) (xy -0.508 1.27) (xy -0.508 0.762)
-					)
-					(stroke
-						(width 0.2032)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 -1.27) (xy -1.016 1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 -1.27) (xy -1.524 -1.27) (xy -1.524 -0.762)
-					)
-					(stroke
-						(width 0.2032)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy -1.016 0) (xy 1.27 1.27) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Schottky_1_1"
-				(pin passive line
-					(at -2.54 0 0)
-					(length 1.27)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 1.27)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "LibreSolar:INA299"
 			(pin_names
 				(offset 0.127)
@@ -1498,7 +1683,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "100V / 1.4-A Peak Half Bridge Gate Driver"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1509,17 +1694,18 @@
 					)
 				)
 			)
-			(property "ki_locked" ""
+			(property "ki_keywords" "half bridge gate driver"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "ki_fp_filters" "*LIBRESOLAR_SOIC-8-N*"
+			(property "ki_fp_filters" "*SOIC-8*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1536,7 +1722,7 @@
 					(end 5.08 -7.62)
 					(stroke
 						(width 0)
-						(type solid)
+						(type default)
 					)
 					(fill
 						(type background)
@@ -1684,408 +1870,6 @@
 						(effects
 							(font
 								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "LibreSolar:R"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at -1.905 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R"
-				(at 1.905 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -4.445 -2.54 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Resistor_* R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_0_1"
-				(rectangle
-					(start -0.762 1.778)
-					(end 0.762 -1.778)
-					(stroke
-						(width 0.2032)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 0.762)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 0.762)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Project:C"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C"
-				(at 0.635 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0.635 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Unpolarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C? C_????_* C_???? SMD*_c Capacitor*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_0_1"
-				(polyline
-					(pts
-						(xy -1.524 0.508) (xy 0 0.508) (xy 1.524 0.508)
-					)
-					(stroke
-						(width 0.3048)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
-					)
-					(stroke
-						(width 0.3302)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 1.905)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Project:R"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at -1.905 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R"
-				(at 1.905 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at -4.445 -2.54 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Resistor_* R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_0_1"
-				(rectangle
-					(start -0.762 1.778)
-					(end 0.762 -1.778)
-					(stroke
-						(width 0.2032)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 0.762)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 0.762)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
 							)
 						)
 					)
@@ -2875,7 +2659,7 @@
 	)
 	(text "Internal temperature"
 		(exclude_from_sim no)
-		(at 239.776 56.642 0)
+		(at 234.696 55.372 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -2923,6 +2707,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "151d561f-9542-4616-8e96-eae504d8c108")
+	)
+	(junction
+		(at 241.3 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ac41086-d112-4dd3-98be-117f04f3e3bd")
 	)
 	(junction
 		(at 93.98 91.44)
@@ -3069,7 +2859,7 @@
 		(uuid "c018a690-9122-4902-8495-c5552bde34bc")
 	)
 	(junction
-		(at 259.08 77.47)
+		(at 254 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c0c6708b-7703-46fc-be20-17926e365c4d")
@@ -3141,7 +2931,7 @@
 		(uuid "e2b75e3d-942d-4ca8-918d-2abb64562686")
 	)
 	(junction
-		(at 259.08 74.93)
+		(at 254 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e3ca7b66-59c9-4cc0-8b81-44fe2b788849")
@@ -3248,7 +3038,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 77.47) (xy 259.08 81.28)
+			(xy 254 76.2) (xy 254 80.01)
 		)
 		(stroke
 			(width 0)
@@ -3378,7 +3168,17 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 74.93) (xy 259.08 74.93)
+			(xy 241.3 72.39) (xy 241.3 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a5b8514-f9b1-436e-af4b-0bdde6c06fac")
+	)
+	(wire
+		(pts
+			(xy 257.81 73.66) (xy 254 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3398,7 +3198,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 74.93) (xy 259.08 77.47)
+			(xy 254 73.66) (xy 254 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3418,7 +3218,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 87.63) (xy 246.38 92.71)
+			(xy 241.3 86.36) (xy 241.3 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3578,7 +3378,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 88.9) (xy 259.08 92.71)
+			(xy 254 87.63) (xy 254 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3898,7 +3698,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 72.39) (xy 259.08 74.93)
+			(xy 254 71.12) (xy 254 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3988,7 +3788,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 82.55) (xy 246.38 77.47)
+			(xy 241.3 81.28) (xy 241.3 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4108,7 +3908,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 77.47) (xy 259.08 77.47)
+			(xy 241.3 76.2) (xy 254 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4438,7 +4238,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 64.77) (xy 259.08 67.31)
+			(xy 254 63.5) (xy 254 66.04)
 		)
 		(stroke
 			(width 0)
@@ -4746,16 +4546,6 @@
 		)
 		(uuid "a84fb195-61e3-4b83-b881-9da6e29c03f6")
 	)
-	(label "ADC1_IN11"
-		(at 246.38 77.47 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "afa0f2dd-b6a1-45d6-ba34-8e0a1b87fa6e")
-	)
 	(label "SW_NODE"
 		(at 238.76 142.24 180)
 		(effects
@@ -4853,6 +4643,17 @@
 		)
 		(uuid "96e14025-5347-424a-b5ec-c85640672e18")
 	)
+	(hierarchical_label "V_TEMP"
+		(shape output)
+		(at 257.81 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "99104ec2-f576-4b8c-8904-6b833e70f758")
+	)
 	(hierarchical_label "DCDC_LV+"
 		(shape bidirectional)
 		(at 76.2 160.02 90)
@@ -4898,7 +4699,7 @@
 		(uuid "f7f1a0fa-cf2c-478c-af28-d646b76f4068")
 	)
 	(symbol
-		(lib_id "LibreSolar:CP")
+		(lib_id "Device:C_Polarized_Small")
 		(at 185.42 63.5 0)
 		(mirror y)
 		(unit 1)
@@ -4932,7 +4733,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_18x17.5"
-			(at 184.785 69.215 0)
+			(at 185.42 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4940,11 +4741,11 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.785 61.595 0)
+			(at 185.42 63.5 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4953,8 +4754,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Polarized capacitor, small symbol"
 			(at 185.42 63.5 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5023,7 +4825,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:C")
+		(lib_id "Device:C_Small")
 		(at 243.84 137.16 0)
 		(unit 1)
 		(body_style 1)
@@ -5068,6 +4870,7 @@
 		)
 		(property "Datasheet" ""
 			(at 243.84 137.16 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5076,8 +4879,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 243.84 137.16 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 243.84 147.32 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5146,7 +4950,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:C")
+		(lib_id "Device:C_Small")
 		(at 165.1 63.5 0)
 		(mirror y)
 		(unit 1)
@@ -5192,6 +4996,7 @@
 		)
 		(property "Datasheet" ""
 			(at 165.1 63.5 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5200,8 +5005,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 165.1 63.5 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 165.1 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5270,7 +5076,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:C")
+		(lib_id "Device:C_Small")
 		(at 101.6 71.12 0)
 		(mirror y)
 		(unit 1)
@@ -5304,7 +5110,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:C_0603_1608"
-			(at 101.6 76.2 0)
+			(at 101.6 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5315,7 +5121,8 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.965 69.215 0)
+			(at 101.6 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5324,8 +5131,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 101.6 71.12 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 101.6 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5394,7 +5202,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:R")
+		(lib_id "Device:R_Small")
 		(at 101.6 83.82 180)
 		(unit 1)
 		(body_style 1)
@@ -5437,6 +5245,7 @@
 		)
 		(property "Datasheet" ""
 			(at 101.6 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5445,8 +5254,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 101.6 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5637,7 +5447,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:C")
+		(lib_id "Device:C_Small")
 		(at 198.12 121.92 0)
 		(unit 1)
 		(body_style 1)
@@ -5682,6 +5492,7 @@
 		)
 		(property "Datasheet" ""
 			(at 198.12 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5690,8 +5501,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 198.12 121.92 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 198.12 132.08 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5760,7 +5572,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:CP")
+		(lib_id "Device:C_Polarized_Small")
 		(at 195.58 63.5 0)
 		(mirror y)
 		(unit 1)
@@ -5794,7 +5606,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_18x17.5"
-			(at 194.945 69.215 0)
+			(at 195.58 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5802,11 +5614,11 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 194.945 61.595 0)
+			(at 195.58 63.5 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5815,8 +5627,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Polarized capacitor, small symbol"
 			(at 195.58 63.5 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5885,7 +5698,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:D_Schottky")
+		(lib_id "Device:D_Schottky_Small")
 		(at 139.7 68.58 0)
 		(mirror y)
 		(unit 1)
@@ -5917,7 +5730,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 139.7 65.4304 0)
+			(at 139.7 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5929,6 +5742,7 @@
 		)
 		(property "Datasheet" ""
 			(at 139.7 68.58 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5937,8 +5751,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Schottky diode, small symbol"
 			(at 139.7 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6018,7 +5833,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:D_Schottky")
+		(lib_id "Device:D_Schottky_Small")
 		(at 139.7 45.72 0)
 		(mirror y)
 		(unit 1)
@@ -6050,7 +5865,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 139.7 42.5704 0)
+			(at 139.7 45.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6062,6 +5877,7 @@
 		)
 		(property "Datasheet" ""
 			(at 139.7 45.72 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6070,8 +5886,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Schottky diode, small symbol"
 			(at 139.7 45.72 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6151,7 +5968,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:D")
+		(lib_id "Device:D_Small")
 		(at 226.06 124.46 0)
 		(mirror y)
 		(unit 1)
@@ -6195,6 +6012,7 @@
 		)
 		(property "Datasheet" ""
 			(at 226.06 124.46 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6203,8 +6021,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Diode, small symbol"
 			(at 226.06 124.46 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6246,6 +6065,28 @@
 				)
 			)
 		)
+		(property "Sim.Device" "D"
+			(at 226.06 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 226.06 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a20360c9-c77a-472f-8d6f-2a865beb8dac")
 		)
@@ -6262,7 +6103,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:R")
+		(lib_id "Device:R_Small")
 		(at 243.84 129.54 0)
 		(unit 1)
 		(body_style 1)
@@ -6305,6 +6146,7 @@
 		)
 		(property "Datasheet" ""
 			(at 243.84 129.54 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6313,8 +6155,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 243.84 129.54 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6372,7 +6215,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:R")
+		(lib_id "Device:R_Small")
 		(at 139.7 76.2 90)
 		(mirror x)
 		(unit 1)
@@ -6416,6 +6259,7 @@
 		)
 		(property "Datasheet" ""
 			(at 139.7 76.2 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6424,8 +6268,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 139.7 76.2 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6483,7 +6328,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:R")
+		(lib_id "Device:R_Small")
 		(at 139.7 53.34 90)
 		(mirror x)
 		(unit 1)
@@ -6527,6 +6372,7 @@
 		)
 		(property "Datasheet" ""
 			(at 139.7 53.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6535,8 +6381,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 139.7 53.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6594,7 +6441,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:R")
+		(lib_id "Device:R_Small")
 		(at 76.2 63.5 90)
 		(mirror x)
 		(unit 1)
@@ -6638,6 +6485,7 @@
 		)
 		(property "Datasheet" ""
 			(at 76.2 63.5 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6646,8 +6494,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 76.2 63.5 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6856,7 +6705,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:R")
+		(lib_id "Device:R_Small")
 		(at 43.18 154.94 0)
 		(unit 1)
 		(body_style 1)
@@ -6887,7 +6736,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:R_0603_1608"
-			(at 38.735 157.48 90)
+			(at 43.18 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6899,6 +6748,7 @@
 		)
 		(property "Datasheet" ""
 			(at 43.18 154.94 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6907,8 +6757,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 43.18 154.94 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6977,7 +6828,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:R")
+		(lib_id "Device:R_Small")
 		(at 43.18 144.78 0)
 		(unit 1)
 		(body_style 1)
@@ -7008,7 +6859,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:R_0603_1608"
-			(at 38.735 147.32 90)
+			(at 43.18 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7020,6 +6871,7 @@
 		)
 		(property "Datasheet" ""
 			(at 43.18 144.78 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7028,8 +6880,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 43.18 144.78 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7098,7 +6951,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:R")
+		(lib_id "Device:R_Small")
 		(at 76.2 165.1 0)
 		(unit 1)
 		(body_style 1)
@@ -7129,7 +6982,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:R_0603_1608"
-			(at 71.755 167.64 90)
+			(at 76.2 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7141,6 +6994,7 @@
 		)
 		(property "Datasheet" ""
 			(at 76.2 165.1 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7149,8 +7003,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 76.2 165.1 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7219,7 +7074,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:R")
+		(lib_id "Device:R_Small")
 		(at 76.2 175.26 0)
 		(unit 1)
 		(body_style 1)
@@ -7250,7 +7105,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:R_0603_1608"
-			(at 71.755 177.8 90)
+			(at 76.2 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7262,6 +7117,7 @@
 		)
 		(property "Datasheet" ""
 			(at 76.2 175.26 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7270,8 +7126,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 76.2 175.26 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7340,7 +7197,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:C")
+		(lib_id "Device:C_Small")
 		(at 66.04 175.26 0)
 		(unit 1)
 		(body_style 1)
@@ -7373,7 +7230,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:C_0603_1608"
-			(at 66.04 180.34 0)
+			(at 66.04 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7384,7 +7241,8 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.675 173.355 0)
+			(at 66.04 175.26 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7393,8 +7251,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 66.04 175.26 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 66.04 185.42 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7452,7 +7311,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:R")
+		(lib_id "Device:R_Small")
 		(at 215.9 124.46 270)
 		(unit 1)
 		(body_style 1)
@@ -7495,6 +7354,7 @@
 		)
 		(property "Datasheet" ""
 			(at 215.9 124.46 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7503,8 +7363,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 215.9 124.46 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7562,7 +7423,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:CP")
+		(lib_id "Device:C_Polarized_Small")
 		(at 58.42 76.2 0)
 		(mirror y)
 		(unit 1)
@@ -7608,6 +7469,7 @@
 		)
 		(property "Datasheet" ""
 			(at 58.42 76.2 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7616,8 +7478,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Polarized capacitor, small symbol"
 			(at 58.42 76.2 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7686,7 +7549,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:C")
+		(lib_id "Device:C_Small")
 		(at 175.26 63.5 0)
 		(mirror y)
 		(unit 1)
@@ -7732,6 +7595,7 @@
 		)
 		(property "Datasheet" ""
 			(at 175.26 63.5 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7740,8 +7604,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 175.26 63.5 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 175.26 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7873,8 +7738,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "100V / 1.4-A Peak Half Bridge Gate Driver"
 			(at 220.98 139.7 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8172,7 +8038,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:C")
+		(lib_id "Device:C_Small")
 		(at 33.02 154.94 0)
 		(unit 1)
 		(body_style 1)
@@ -8205,7 +8071,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:C_0603_1608"
-			(at 33.02 160.02 0)
+			(at 33.02 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8216,7 +8082,8 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.655 153.035 0)
+			(at 33.02 154.94 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8225,8 +8092,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 33.02 154.94 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 33.02 165.1 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8459,7 +8327,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:C")
+		(lib_id "Device:C_Small")
 		(at 124.46 152.4 0)
 		(unit 1)
 		(body_style 1)
@@ -8504,6 +8372,7 @@
 		)
 		(property "Datasheet" ""
 			(at 124.46 152.4 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8512,8 +8381,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 124.46 152.4 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 124.46 162.56 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8582,7 +8452,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:C")
+		(lib_id "Device:C_Small")
 		(at 160.02 139.7 0)
 		(unit 1)
 		(body_style 1)
@@ -8627,6 +8497,7 @@
 		)
 		(property "Datasheet" ""
 			(at 160.02 139.7 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8635,8 +8506,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 160.02 139.7 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 160.02 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8768,7 +8640,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:R")
+		(lib_id "Device:R_Small")
 		(at 154.94 134.62 90)
 		(mirror x)
 		(unit 1)
@@ -8812,6 +8684,7 @@
 		)
 		(property "Datasheet" ""
 			(at 154.94 134.62 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8820,8 +8693,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 154.94 134.62 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9190,7 +9064,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:R")
+		(lib_id "Device:R_Small")
 		(at 114.3 127 90)
 		(mirror x)
 		(unit 1)
@@ -9234,6 +9108,7 @@
 		)
 		(property "Datasheet" ""
 			(at 114.3 127 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9242,8 +9117,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 114.3 127 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9312,7 +9188,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:R")
+		(lib_id "Device:R_Small")
 		(at 114.3 137.16 90)
 		(mirror x)
 		(unit 1)
@@ -9356,6 +9232,7 @@
 		)
 		(property "Datasheet" ""
 			(at 114.3 137.16 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9364,8 +9241,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 114.3 137.16 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9434,7 +9312,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:C")
+		(lib_id "Device:C_Small")
 		(at 121.92 132.08 0)
 		(unit 1)
 		(body_style 1)
@@ -9479,6 +9357,7 @@
 		)
 		(property "Datasheet" ""
 			(at 121.92 132.08 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9487,8 +9366,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 121.92 132.08 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 121.92 142.24 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9622,7 +9502,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:R")
+		(lib_id "Device:R_Small")
 		(at 93.98 83.82 180)
 		(unit 1)
 		(body_style 1)
@@ -9665,6 +9545,7 @@
 		)
 		(property "Datasheet" ""
 			(at 93.98 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9673,8 +9554,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor, small symbol"
 			(at 93.98 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10132,7 +10014,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:CP")
+		(lib_id "Device:C_Polarized_Small")
 		(at 48.26 76.2 0)
 		(mirror y)
 		(unit 1)
@@ -10178,6 +10060,7 @@
 		)
 		(property "Datasheet" ""
 			(at 48.26 76.2 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10186,8 +10069,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Polarized capacitor, small symbol"
 			(at 48.26 76.2 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10530,8 +10414,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Project:R")
-		(at 259.08 69.85 0)
+		(lib_id "Device:R_Small")
+		(at 254 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10541,7 +10425,7 @@
 		(dnp no)
 		(uuid "1983e096-c8fa-4789-881b-a9fc3eb820af")
 		(property "Reference" "R7"
-			(at 257.302 69.85 90)
+			(at 252.222 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10551,7 +10435,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 260.858 69.85 90)
+			(at 255.778 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10561,7 +10445,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:R_0603_1608"
-			(at 259.08 69.85 0)
+			(at 254 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10572,7 +10456,8 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 259.08 69.85 0)
+			(at 254 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10581,8 +10466,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 259.08 69.85 0)
+		(property "Description" "Resistor, small symbol"
+			(at 254 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10592,7 +10478,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 22.86 201.93 0)
+			(at 17.78 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10603,7 +10489,7 @@
 			)
 		)
 		(property "PartNumber" "RC0603FR-0710KL"
-			(at 22.86 201.93 0)
+			(at 17.78 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10614,7 +10500,7 @@
 			)
 		)
 		(property "Remarks" "1%"
-			(at 259.08 69.85 0)
+			(at 254 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10625,7 +10511,7 @@
 			)
 		)
 		(property "LCSC" "C98220"
-			(at 259.08 69.85 90)
+			(at 254 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10651,7 +10537,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:C")
+		(lib_id "Device:C_Small")
 		(at 68.58 76.2 0)
 		(mirror y)
 		(unit 1)
@@ -10697,6 +10583,7 @@
 		)
 		(property "Datasheet" ""
 			(at 68.58 76.2 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10705,8 +10592,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 68.58 76.2 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 68.58 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10787,7 +10675,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 259.08 64.77 0)
+		(at 254 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10797,7 +10685,7 @@
 		(dnp no)
 		(uuid "2a8c0ef6-b8e7-4da0-94b3-f978ce1297a1")
 		(property "Reference" "#PWR0104"
-			(at 259.08 68.58 0)
+			(at 254 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10808,7 +10696,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 259.08 61.214 0)
+			(at 254 59.944 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10818,7 +10706,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 259.08 64.77 0)
+			(at 254 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10828,7 +10716,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 259.08 64.77 0)
+			(at 254 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10838,7 +10726,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 259.08 64.77 0)
+			(at 254 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10861,7 +10749,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 259.08 92.71 0)
+		(at 254 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10871,7 +10759,7 @@
 		(dnp no)
 		(uuid "2aef3320-1caf-49e2-8fe1-c1cc7dbbef24")
 		(property "Reference" "#PWR0103"
-			(at 259.08 99.06 0)
+			(at 254 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10882,7 +10770,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 259.08 96.52 0)
+			(at 254 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10892,7 +10780,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 259.08 92.71 0)
+			(at 254 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10902,7 +10790,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 259.08 92.71 0)
+			(at 254 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10912,7 +10800,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 259.08 92.71 0)
+			(at 254 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10935,7 +10823,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 246.38 92.71 0)
+		(at 241.3 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10945,7 +10833,7 @@
 		(dnp no)
 		(uuid "329bcf95-3618-4d7e-a6bf-14abf1ea9d5c")
 		(property "Reference" "#PWR0102"
-			(at 246.38 99.06 0)
+			(at 241.3 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10956,7 +10844,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 246.38 96.52 0)
+			(at 241.3 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10966,7 +10854,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 246.38 92.71 0)
+			(at 241.3 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10976,7 +10864,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 246.38 92.71 0)
+			(at 241.3 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10986,7 +10874,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 246.38 92.71 0)
+			(at 241.3 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11009,7 +10897,7 @@
 	)
 	(symbol
 		(lib_id "Device:Thermistor_NTC")
-		(at 259.08 85.09 0)
+		(at 254 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11019,7 +10907,7 @@
 		(dnp no)
 		(uuid "4909a5e4-34f0-4586-905c-7e5576b25ebe")
 		(property "Reference" "RT1"
-			(at 255.27 85.09 90)
+			(at 250.19 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11029,7 +10917,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 261.62 85.09 90)
+			(at 256.54 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11039,7 +10927,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 259.08 83.82 0)
+			(at 254 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11050,7 +10938,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 259.08 83.82 0)
+			(at 254 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11061,7 +10949,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 259.08 85.09 0)
+			(at 254 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11071,7 +10959,7 @@
 			)
 		)
 		(property "Manufacturer" "TDK"
-			(at 22.86 233.68 0)
+			(at 17.78 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11082,7 +10970,7 @@
 			)
 		)
 		(property "PartNumber" "NTCG163JF103FT1S"
-			(at 22.86 233.68 0)
+			(at 17.78 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11093,7 +10981,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 259.08 85.09 90)
+			(at 254 83.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11327,7 +11215,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 261.62 74.93 270)
+		(at 241.3 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11337,7 +11225,7 @@
 		(dnp no)
 		(uuid "7e1bc478-f705-4615-bec7-a0bd77e867b9")
 		(property "Reference" "TP15"
-			(at 269.24 74.93 90)
+			(at 241.3 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11347,7 +11235,7 @@
 			)
 		)
 		(property "Value" "1.5mm"
-			(at 261.8994 78.8162 0)
+			(at 245.1862 72.1106 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11359,7 +11247,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 261.62 80.01 0)
+			(at 246.38 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11370,7 +11258,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 261.62 80.01 0)
+			(at 246.38 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11381,7 +11269,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 261.62 74.93 0)
+			(at 241.3 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11391,7 +11279,7 @@
 			)
 		)
 		(property "Config" "+info"
-			(at 48.26 -123.19 0)
+			(at 43.18 285.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11402,7 +11290,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 261.62 74.93 90)
+			(at 241.3 72.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11425,8 +11313,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Project:C")
-		(at 246.38 85.09 0)
+		(lib_id "Device:C_Small")
+		(at 241.3 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11436,7 +11324,7 @@
 		(dnp no)
 		(uuid "8c815d6a-647a-478c-b6c5-bf8a9a80c006")
 		(property "Reference" "C9"
-			(at 247.015 83.185 0)
+			(at 241.935 81.915 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11447,7 +11335,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 247.015 86.995 0)
+			(at 241.935 85.725 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11458,7 +11346,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:C_0603_1608"
-			(at 246.38 90.17 0)
+			(at 241.3 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11469,7 +11357,8 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.015 83.185 0)
+			(at 241.3 83.82 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11478,8 +11367,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 246.38 85.09 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 241.3 93.98 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11489,7 +11379,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 22.86 233.68 0)
+			(at 17.78 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11500,7 +11390,7 @@
 			)
 		)
 		(property "PartNumber" "CL10B104KC8NNNC"
-			(at 22.86 233.68 0)
+			(at 17.78 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11511,7 +11401,7 @@
 			)
 		)
 		(property "LCSC" "C15725"
-			(at 246.38 85.09 0)
+			(at 241.3 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11522,7 +11412,7 @@
 			)
 		)
 		(property "Remarks" "CL10B104KC8NNNC"
-			(at 246.38 85.09 0)
+			(at 241.3 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11548,7 +11438,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LibreSolar:C")
+		(lib_id "Device:C_Small")
 		(at 83.82 76.2 0)
 		(mirror y)
 		(unit 1)
@@ -11594,6 +11484,7 @@
 		)
 		(property "Datasheet" ""
 			(at 83.82 76.2 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11602,8 +11493,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 83.82 76.2 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 83.82 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
