@@ -8256,7 +8256,7 @@
 	)
 	(text "Dump Load"
 		(exclude_from_sim no)
-		(at 23.622 81.788 0)
+		(at 23.622 86.868 0)
 		(effects
 			(font
 				(size 2.032 2.032)
@@ -8384,7 +8384,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 96.52) (xy 50.8 96.52)
+			(xy 38.1 101.6) (xy 50.8 101.6)
 		)
 		(stroke
 			(width 0)
@@ -8401,6 +8401,16 @@
 			(type default)
 		)
 		(uuid "113fbd5a-41d8-496a-bf03-1f8faee72d14")
+	)
+	(wire
+		(pts
+			(xy 137.16 109.22) (xy 149.86 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11dfce4a-4553-40c0-9b05-55fe7915fb49")
 	)
 	(wire
 		(pts
@@ -8421,16 +8431,6 @@
 			(type default)
 		)
 		(uuid "18e22de7-38ab-453f-b649-ec2789a2c901")
-	)
-	(wire
-		(pts
-			(xy 137.16 109.22) (xy 149.86 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19ce7f27-c09c-4979-ba5d-35629281967a")
 	)
 	(wire
 		(pts
@@ -8474,7 +8474,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 91.44) (xy 50.8 91.44)
+			(xy 38.1 96.52) (xy 50.8 96.52)
 		)
 		(stroke
 			(width 0)
@@ -8491,6 +8491,26 @@
 			(type default)
 		)
 		(uuid "30eb4001-9673-4dfb-894b-743b8ed6df8d")
+	)
+	(wire
+		(pts
+			(xy 137.16 71.12) (xy 149.86 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "344c5978-a573-4cf1-a813-4011726be659")
+	)
+	(wire
+		(pts
+			(xy 73.66 68.58) (xy 96.52 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "386aae10-f039-433f-b300-77376c487f27")
 	)
 	(wire
 		(pts
@@ -8564,6 +8584,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 66.04) (xy 96.52 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50a7e695-7c57-471b-b3f4-4f7b727fb02a")
+	)
+	(wire
+		(pts
 			(xy 68.58 134.62) (xy 96.52 134.62)
 		)
 		(stroke
@@ -8624,7 +8654,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 96.52) (xy 149.86 96.52)
+			(xy 137.16 91.44) (xy 149.86 91.44)
 		)
 		(stroke
 			(width 0)
@@ -8684,7 +8714,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 58.42) (xy 78.74 60.96)
+			(xy 78.74 53.34) (xy 78.74 55.88)
 		)
 		(stroke
 			(width 0)
@@ -8704,7 +8734,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 88.9) (xy 137.16 88.9)
+			(xy 137.16 83.82) (xy 149.86 83.82)
 		)
 		(stroke
 			(width 0)
@@ -8784,17 +8814,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 81.28) (xy 137.16 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92fcd166-5735-462e-83e3-2b8dd647d1f4")
-	)
-	(wire
-		(pts
-			(xy 83.82 91.44) (xy 96.52 91.44)
+			(xy 83.82 96.52) (xy 96.52 96.52)
 		)
 		(stroke
 			(width 0)
@@ -8864,13 +8884,23 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 83.82) (xy 137.16 83.82)
+			(xy 137.16 78.74) (xy 149.86 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "b2745cbf-461d-4c7f-984f-4b9da1e7cda1")
+	)
+	(wire
+		(pts
+			(xy 137.16 76.2) (xy 149.86 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b36ca5e3-00f6-4051-9c69-b6696e5f8f5e")
 	)
 	(wire
 		(pts
@@ -8914,6 +8944,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 68.58) (xy 149.86 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3385dd4-cfff-4ba4-a68a-6cf9f9f62413")
+	)
+	(wire
+		(pts
 			(xy 177.8 127) (xy 190.5 127)
 		)
 		(stroke
@@ -8934,6 +8974,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 71.12) (xy 96.52 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db8984c5-d766-4f44-b4a4-f4820ea0fb35")
+	)
+	(wire
+		(pts
 			(xy 200.66 43.18) (xy 233.68 43.18)
 		)
 		(stroke
@@ -8944,7 +8994,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 58.42) (xy 78.74 58.42)
+			(xy 73.66 53.34) (xy 78.74 53.34)
 		)
 		(stroke
 			(width 0)
@@ -8974,7 +9024,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 96.52) (xy 96.52 96.52)
+			(xy 83.82 101.6) (xy 96.52 101.6)
 		)
 		(stroke
 			(width 0)
@@ -9004,16 +9054,6 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 73.66) (xy 137.16 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f13fee5c-e336-4b53-be9a-b10334e0345c")
-	)
-	(wire
-		(pts
 			(xy 259.08 146.05) (xy 259.08 148.59)
 		)
 		(stroke
@@ -9031,16 +9071,6 @@
 			(type default)
 		)
 		(uuid "f87f0f43-7d1b-40a0-a995-62e52317ea58")
-	)
-	(wire
-		(pts
-			(xy 149.86 76.2) (xy 137.16 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9a4f905-f3ce-435d-8f22-de71051358c7")
 	)
 	(wire
 		(pts
@@ -9064,7 +9094,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 91.44) (xy 137.16 91.44)
+			(xy 137.16 86.36) (xy 149.86 86.36)
 		)
 		(stroke
 			(width 0)
@@ -9073,7 +9103,7 @@
 		(uuid "fe98411a-b6f3-4c8a-a9eb-179d0dce7a48")
 	)
 	(label "LV+"
-		(at 43.18 91.44 0)
+		(at 43.18 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10206,7 +10236,7 @@
 	)
 	(symbol
 		(lib_id "LibreSolar:Screw_Terminal_1x02_Large")
-		(at 33.02 93.98 0)
+		(at 33.02 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10217,7 +10247,7 @@
 		(fields_autoplaced yes)
 		(uuid "2cd31424-e314-42ec-a047-f45828f2ba08")
 		(property "Reference" "J6"
-			(at 33.655 85.09 0)
+			(at 33.655 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10227,7 +10257,7 @@
 			)
 		)
 		(property "Value" "MKDS 5/ 2-9,5"
-			(at 33.655 87.63 0)
+			(at 33.655 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10237,7 +10267,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:Phoenix_Contact_MKDS_5-2-9,5"
-			(at 33.02 99.695 0)
+			(at 33.02 104.775 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10248,7 +10278,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 32.385 93.98 0)
+			(at 32.385 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10259,7 +10289,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal 1x02"
-			(at 33.02 93.98 0)
+			(at 33.02 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10270,7 +10300,7 @@
 			)
 		)
 		(property "Manufacturer" "Phoenix Contact"
-			(at 33.02 93.98 0)
+			(at 33.02 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10281,7 +10311,7 @@
 			)
 		)
 		(property "PartNumber" "1714971"
-			(at 33.02 93.98 0)
+			(at 33.02 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10292,7 +10322,7 @@
 			)
 		)
 		(property "Remarks" "Alternative: DECA MB910-952M"
-			(at 33.02 93.98 0)
+			(at 33.02 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10303,7 +10333,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 33.02 93.98 0)
+			(at 33.02 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11859,7 +11889,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 78.74 60.96 0)
+		(at 78.74 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11869,7 +11899,7 @@
 		(dnp no)
 		(uuid "fc430f4e-340c-45b8-b5a2-1e850e19480a")
 		(property "Reference" "#PWR05"
-			(at 78.74 67.31 0)
+			(at 78.74 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11880,7 +11910,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 78.74 64.77 0)
+			(at 78.74 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11890,7 +11920,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 60.96 0)
+			(at 78.74 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11900,7 +11930,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 60.96 0)
+			(at 78.74 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11910,7 +11940,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 78.74 60.96 0)
+			(at 78.74 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11933,7 +11963,7 @@
 	)
 	(sheet
 		(at 149.86 43.18)
-		(size 30.48 58.42)
+		(size 30.48 53.34)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -11959,7 +11989,7 @@
 			)
 		)
 		(property "Sheetfile" "dcdc.kicad_sch"
-			(at 149.86 102.1846 0)
+			(at 149.86 97.1046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11970,7 +12000,7 @@
 			)
 		)
 		(pin "V_DCDC_H" output
-			(at 149.86 73.66 180)
+			(at 149.86 68.58 180)
 			(uuid "b1913035-3f50-448f-92cd-92f32219bf66")
 			(effects
 				(font
@@ -11980,7 +12010,7 @@
 			)
 		)
 		(pin "V_DCDC_L" output
-			(at 149.86 76.2 180)
+			(at 149.86 71.12 180)
 			(uuid "4acadc1d-a61c-49b7-ae33-8d6300c87335")
 			(effects
 				(font
@@ -11990,7 +12020,7 @@
 			)
 		)
 		(pin "I_DCDC" output
-			(at 149.86 81.28 180)
+			(at 149.86 76.2 180)
 			(uuid "5a51bf76-8906-4ca3-9300-19d8ce7df780")
 			(effects
 				(font
@@ -12020,7 +12050,7 @@
 			)
 		)
 		(pin "PWM_HS" input
-			(at 149.86 88.9 180)
+			(at 149.86 83.82 180)
 			(uuid "169dd4cc-ef16-4676-9235-7c9545267e44")
 			(effects
 				(font
@@ -12030,7 +12060,7 @@
 			)
 		)
 		(pin "PWM_LS" input
-			(at 149.86 91.44 180)
+			(at 149.86 86.36 180)
 			(uuid "abf63d62-f3d5-41b4-a9ed-04dc6d687ec7")
 			(effects
 				(font
@@ -12040,7 +12070,7 @@
 			)
 		)
 		(pin "I_DCDC_REF" input
-			(at 149.86 83.82 180)
+			(at 149.86 78.74 180)
 			(uuid "559f2b7b-9468-44b4-ab5c-dea545a5b91a")
 			(effects
 				(font
@@ -12060,7 +12090,7 @@
 			)
 		)
 		(pin "V_TEMP" output
-			(at 149.86 96.52 180)
+			(at 149.86 91.44 180)
 			(uuid "c817e79c-ca53-44b7-9995-2f8af7d2a685")
 			(effects
 				(font
@@ -12078,8 +12108,8 @@
 		)
 	)
 	(sheet
-		(at 96.52 68.58)
-		(size 40.64 88.9)
+		(at 96.52 58.42)
+		(size 40.64 99.06)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -12094,7 +12124,7 @@
 		)
 		(uuid "00000000-0000-0000-0000-000058a68dcb")
 		(property "Sheetname" "MCU"
-			(at 96.52 67.4874 0)
+			(at 96.52 57.3274 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12216,7 +12246,7 @@
 			)
 		)
 		(pin "DAC1_OUT1" output
-			(at 137.16 83.82 0)
+			(at 137.16 78.74 0)
 			(uuid "e03f16e0-cf2d-4113-a86d-d4e3a24aa647")
 			(effects
 				(font
@@ -12226,7 +12256,7 @@
 			)
 		)
 		(pin "TIM1_CH2" output
-			(at 137.16 88.9 0)
+			(at 137.16 83.82 0)
 			(uuid "56cccafc-f4bc-488b-8c16-f5de15f0103a")
 			(effects
 				(font
@@ -12236,7 +12266,7 @@
 			)
 		)
 		(pin "TIM1_CH2N" output
-			(at 137.16 91.44 0)
+			(at 137.16 86.36 0)
 			(uuid "2ea363e9-3823-4d2d-b5a3-7eee716aad1c")
 			(effects
 				(font
@@ -12246,7 +12276,7 @@
 			)
 		)
 		(pin "TIM2_CH2" output
-			(at 96.52 91.44 180)
+			(at 96.52 96.52 180)
 			(uuid "c4354864-9d50-4478-9eb4-acfababc4000")
 			(effects
 				(font
@@ -12266,7 +12296,7 @@
 			)
 		)
 		(pin "ADC_IN3" input
-			(at 137.16 81.28 0)
+			(at 137.16 76.2 0)
 			(uuid "c4a91662-1291-4aa1-8375-23a33f5f661a")
 			(effects
 				(font
@@ -12276,7 +12306,7 @@
 			)
 		)
 		(pin "ADC_IN2" input
-			(at 137.16 76.2 0)
+			(at 137.16 71.12 0)
 			(uuid "2ea32cd5-698a-4da7-9ff9-2d05bc6d0251")
 			(effects
 				(font
@@ -12286,7 +12316,7 @@
 			)
 		)
 		(pin "ADC_IN5" input
-			(at 137.16 73.66 0)
+			(at 137.16 68.58 0)
 			(uuid "a94b6232-9323-40d1-aeea-56f3e7f0fb79")
 			(effects
 				(font
@@ -12296,7 +12326,7 @@
 			)
 		)
 		(pin "ADC_IN0" input
-			(at 96.52 96.52 180)
+			(at 96.52 101.6 180)
 			(uuid "ca1fb241-3c6c-43c8-b02e-974994e600e5")
 			(effects
 				(font
@@ -12326,13 +12356,43 @@
 			)
 		)
 		(pin "ADC_IN6" input
-			(at 137.16 96.52 0)
+			(at 137.16 91.44 0)
 			(uuid "1b3585f9-61a6-4db5-a43d-17c2166bbe4c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "ADC_IN8" input
+			(at 96.52 66.04 180)
+			(uuid "9bde56e1-b1f5-4c4b-bf4c-b1b8db08c410")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADC_IN9" input
+			(at 96.52 68.58 180)
+			(uuid "e46f70fb-340a-49a1-97c7-f1287080ae85")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADC_IN10" input
+			(at 96.52 71.12 180)
+			(uuid "90fe4a13-e43a-4f7b-af25-281b49979bb0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -12572,7 +12632,7 @@
 		)
 	)
 	(sheet
-		(at 50.8 86.36)
+		(at 50.8 91.44)
 		(size 33.02 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12588,7 +12648,7 @@
 		)
 		(uuid "0b4e98be-24da-4a47-9a4c-f3b6ab022586")
 		(property "Sheetname" "Dump Load"
-			(at 50.8 85.2674 0)
+			(at 50.8 90.3474 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12599,7 +12659,7 @@
 			)
 		)
 		(property "Sheetfile" "dump-load.kicad_sch"
-			(at 50.8 102.1846 0)
+			(at 50.8 107.2646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12610,7 +12670,7 @@
 			)
 		)
 		(pin "DUMP_LOAD-" input
-			(at 50.8 96.52 180)
+			(at 50.8 101.6 180)
 			(uuid "f2264d41-9a97-4220-b5c3-6a2137cbeecb")
 			(effects
 				(font
@@ -12620,7 +12680,7 @@
 			)
 		)
 		(pin "DUMP_LOAD+" output
-			(at 50.8 91.44 180)
+			(at 50.8 96.52 180)
 			(uuid "1d993475-f1a6-4ffa-9ab2-dde1605d3b37")
 			(effects
 				(font
@@ -12630,7 +12690,7 @@
 			)
 		)
 		(pin "LOAD_PWM" input
-			(at 83.82 91.44 0)
+			(at 83.82 96.52 0)
 			(uuid "020b0d44-201f-48a6-bff3-7ff89e626705")
 			(effects
 				(font
@@ -12640,7 +12700,7 @@
 			)
 		)
 		(pin "LOAD_SHUNT_P" output
-			(at 83.82 96.52 0)
+			(at 83.82 101.6 0)
 			(uuid "54aec676-2394-4423-b2cc-8c1baadb77f4")
 			(effects
 				(font
@@ -12659,7 +12719,7 @@
 	)
 	(sheet
 		(at 50.8 43.18)
-		(size 22.86 20.32)
+		(size 22.86 33.02)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -12685,7 +12745,7 @@
 			)
 		)
 		(property "Sheetfile" "rectifier.kicad_sch"
-			(at 50.8 64.0846 0)
+			(at 50.8 76.7846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12736,8 +12796,38 @@
 			)
 		)
 		(pin "LV-" output
-			(at 73.66 58.42 0)
+			(at 73.66 53.34 0)
 			(uuid "99f1953c-77da-4088-bd9a-f16dc432d58a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VMEAS_L1" output
+			(at 73.66 66.04 0)
+			(uuid "5fbe1ea8-3d30-4ca3-9033-6e2ffaeb0b27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VMEAS_L2" output
+			(at 73.66 68.58 0)
+			(uuid "235ba703-d6c1-4c7e-968e-fda92e362303")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VMEAS_L3" output
+			(at 73.66 71.12 0)
+			(uuid "fe30f499-8cfc-4ab8-ad7f-cb02f99da722")
 			(effects
 				(font
 					(size 1.27 1.27)

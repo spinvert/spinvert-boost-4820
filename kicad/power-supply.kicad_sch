@@ -292,172 +292,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D_Zener_Small"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.286 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_Zener_Small"
-				(at 0 -2.286 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Zener diode, small symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_Zener_Small_0_1"
-				(polyline
-					(pts
-						(xy -0.254 1.016) (xy -0.762 1.016) (xy -0.762 -1.016)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 1.016) (xy -0.762 0) (xy 0.762 -1.016) (xy 0.762 1.016)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0) (xy -0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Zener_Small_1_1"
-				(pin passive line
-					(at -2.54 0 0)
-					(length 1.778)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 1.778)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:L_Small"
 			(pin_numbers
 				(hide yes)
@@ -1037,18 +871,17 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_BJT:BC846"
+		(symbol "Regulator_Switching:TPS560200"
 			(pin_names
-				(offset 0)
-				(hide yes)
+				(offset 0.254)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
+			(property "Reference" "U"
+				(at -5.08 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1058,8 +891,8 @@
 					(justify left)
 				)
 			)
-			(property "Value" "BC846"
-				(at 5.08 0 0)
+			(property "Value" "TPS560200"
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1069,21 +902,8 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 5.08 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BC846_SER.pdf"
-				(at 0 0 0)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 1.27 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1094,7 +914,18 @@
 					(justify left)
 				)
 			)
-			(property "Description" "0.1A Ic, 65V Vce, NPN Transistor, SOT-23"
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps560200.pdf"
+				(at -6.35 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "500mA, Synchronous Step-Down Converter With, Adjustable Output Voltage, 4.5-17V Input Voltage, SOT-23-5"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1105,29 +936,7 @@
 					)
 				)
 			)
-			(property "Sim.Device" "NPN"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=B 2=E 3=C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "NPN Transistor"
+			(property "ki_keywords" "Voltage regulator switching buck fixed output analog"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1149,84 +958,24 @@
 					)
 				)
 			)
-			(symbol "BC846_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy 0.635 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 1.905) (xy 0.635 -1.905)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.27 0)
-					(radius 2.8194)
+			(symbol "TPS560200_0_1"
+				(rectangle
+					(start -5.08 3.81)
+					(end 5.08 -5.08)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
-						(type none)
+						(type background)
 					)
 				)
 			)
-			(symbol "BC846_1_1"
-				(polyline
-					(pts
-						(xy 0.635 0.635) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 -0.635) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
+			(symbol "TPS560200_1_1"
 				(pin input line
-					(at -5.08 0 0)
+					(at -7.62 -2.54 0)
 					(length 2.54)
-					(name "B"
+					(name "EN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1241,10 +990,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 2.54 -5.08 90)
+				(pin power_in line
+					(at 0 -7.62 90)
 					(length 2.54)
-					(name "E"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1259,10 +1008,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 2.54 5.08 270)
+				(pin power_out line
+					(at 7.62 2.54 180)
 					(length 2.54)
-					(name "C"
+					(name "PH"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1270,6 +1019,42 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1789,9 +1574,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "HV/LV side to 3.3V (SMPS)"
+	(text "HV/LV side to 12V"
 		(exclude_from_sim no)
-		(at 147.32 33.02 0)
+		(at 107.696 34.29 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -1802,7 +1587,7 @@
 	)
 	(text "C_bst: 2.2 nF required\nby datasheet"
 		(exclude_from_sim no)
-		(at 188.214 38.862 0)
+		(at 167.894 41.402 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1810,9 +1595,9 @@
 		)
 		(uuid "9525c9e8-d877-48f9-9f7e-9de7b9f2a6f3")
 	)
-	(text "12V MOSFET driver supply\nvoltage (emitter follower)"
+	(text "12V to 3.3V"
 		(exclude_from_sim no)
-		(at 88.9 102.87 0)
+		(at 110.744 108.458 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -1833,144 +1618,160 @@
 		(uuid "d6c1c915-281e-4e4e-a20b-dccffb1b5197")
 	)
 	(junction
-		(at 135.89 48.26)
+		(at 156.21 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d83c0e9-367e-4e32-9ab6-d427d3bc92a4")
+	)
+	(junction
+		(at 116.84 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "191092d3-ec9d-40bd-9f9c-6afdfddaba75")
 	)
 	(junction
-		(at 111.76 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1ef073fb-daba-47c2-8f35-e7fb472662a4")
-	)
-	(junction
-		(at 190.5 63.5)
+		(at 170.18 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1fee990b-d59c-4c27-bc94-450ef09759ab")
 	)
 	(junction
-		(at 218.44 53.34)
+		(at 198.12 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "27743dba-39d5-431d-b4b1-bdb34bf6bf66")
 	)
 	(junction
-		(at 205.74 53.34)
+		(at 185.42 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2c632bc4-912c-4d80-b67a-ed63f21b0a66")
 	)
 	(junction
-		(at 102.87 48.26)
+		(at 83.82 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "31845199-72bb-4f45-91e4-044c5b074d09")
 	)
 	(junction
-		(at 180.34 53.34)
+		(at 160.02 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3fc8b492-94dd-4d4a-bf26-29fcea6d0aff")
 	)
 	(junction
-		(at 215.9 53.34)
+		(at 195.58 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "413b3a4d-eabd-4cb3-893a-108d5a90d2d7")
 	)
 	(junction
-		(at 132.08 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4fe5e58c-b6f9-4e5a-9266-5ebfdd7a6042")
-	)
-	(junction
-		(at 149.86 71.12)
+		(at 129.54 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6ebf2801-43c6-4213-9339-f999b7784234")
 	)
 	(junction
-		(at 111.76 130.81)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "931d00ab-d9c7-4946-98b5-4ccc68058952")
-	)
-	(junction
-		(at 200.66 53.34)
+		(at 180.34 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9497c055-4601-4d06-a79d-b81956dedfc5")
 	)
 	(junction
-		(at 210.82 53.34)
+		(at 101.6 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9eb1845f-ba68-4bcc-bb6d-4cc58c523586")
+	)
+	(junction
+		(at 190.5 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a8d17a82-8740-4f75-9c22-6d0381b0d1f6")
 	)
 	(junction
-		(at 149.86 120.65)
+		(at 152.4 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b12b5bb1-6559-48ca-b1d5-246f6c334d04")
+		(uuid "aa77ad94-2ec5-485e-9ca6-b37f4552f6ae")
 	)
 	(junction
-		(at 139.7 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b34699c6-64c2-4a2a-aaf6-4dd9d5210a94")
-	)
-	(junction
-		(at 128.27 48.26)
+		(at 109.22 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b9747513-6039-4eed-8e6c-50d58129eed5")
 	)
 	(junction
-		(at 177.8 53.34)
+		(at 157.48 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c0cbd48c-7118-492b-a469-48c5961354e6")
 	)
 	(junction
-		(at 205.74 73.66)
+		(at 144.78 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2f256b9-1530-4127-a2aa-d995a9e8a403")
+	)
+	(junction
+		(at 185.42 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d17b533a-cf1a-4884-977c-0e6effec0353")
 	)
 	(junction
-		(at 96.52 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d1a4fda1-68dd-4bd3-b181-626e973042c2")
-	)
-	(junction
-		(at 190.5 73.66)
+		(at 170.18 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d40a43a2-31fd-4088-b3b2-8ee43b68317f")
 	)
 	(junction
-		(at 226.06 53.34)
+		(at 91.44 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df04b35e-13bc-40e0-8275-ffd310be5283")
+	)
+	(junction
+		(at 162.56 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e82777c8-0e8f-4419-8f06-e6902216bab2")
+	)
+	(junction
+		(at 205.74 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f3b3887a-78a0-42e1-9bb8-5070ee65605f")
 	)
 	(junction
-		(at 120.65 48.26)
+		(at 148.59 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f845215d-c9ca-4643-ac84-30ef1c39755d")
+	)
+	(junction
+		(at 144.78 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f8fac458-401e-45fd-9070-075d60580662")
+	)
+	(junction
+		(at 101.6 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fa558682-293d-4bb8-ba83-eb44f9cc3b9e")
 	)
 	(no_connect
-		(at 165.1 60.96)
+		(at 114.3 127)
+		(uuid "b14075af-f356-4175-aa2d-278daf0396e9")
+	)
+	(no_connect
+		(at 144.78 63.5)
 		(uuid "e59f643a-65cb-485a-8e41-8963c88e5342")
 	)
 	(wire
 		(pts
-			(xy 200.66 53.34) (xy 200.66 63.5)
+			(xy 180.34 55.88) (xy 180.34 66.04)
 		)
 		(stroke
 			(width 0)
@@ -1980,7 +1781,17 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 73.66) (xy 190.5 73.66)
+			(xy 132.08 132.08) (xy 144.78 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "035f26b2-1ea4-43c1-8b15-d868ae3e6bb5")
+	)
+	(wire
+		(pts
+			(xy 152.4 76.2) (xy 170.18 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1990,7 +1801,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 60.96) (xy 137.16 63.5)
+			(xy 116.84 63.5) (xy 116.84 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2000,7 +1811,17 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 63.5) (xy 182.88 63.5)
+			(xy 162.56 129.54) (xy 162.56 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f8b9144-750a-4b27-b161-07e5979db20c")
+	)
+	(wire
+		(pts
+			(xy 160.02 66.04) (xy 162.56 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2010,7 +1831,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 71.12) (xy 190.5 73.66)
+			(xy 170.18 73.66) (xy 170.18 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2020,7 +1841,37 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 53.34) (xy 226.06 63.5)
+			(xy 152.4 129.54) (xy 152.4 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "158ee374-5985-452b-90ab-9a28f431fbe0")
+	)
+	(wire
+		(pts
+			(xy 129.54 127) (xy 132.08 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1783f456-fb71-481e-a7aa-7a3322999e47")
+	)
+	(wire
+		(pts
+			(xy 121.92 132.08) (xy 121.92 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b262248-f46d-444c-b917-3f5656dfd012")
+	)
+	(wire
+		(pts
+			(xy 205.74 55.88) (xy 205.74 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2030,7 +1881,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 53.34) (xy 218.44 53.34)
+			(xy 195.58 55.88) (xy 198.12 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2040,7 +1891,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 60.96) (xy 139.7 60.96)
+			(xy 116.84 63.5) (xy 119.38 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2050,17 +1901,27 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 120.65) (xy 111.76 123.19)
+			(xy 91.44 129.54) (xy 91.44 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2251c3f4-0b85-48aa-81bb-d79524f9d061")
+		(uuid "1fc711eb-dd14-410f-8d74-519e5b7e09e8")
 	)
 	(wire
 		(pts
-			(xy 180.34 53.34) (xy 187.96 53.34)
+			(xy 101.6 121.92) (xy 101.6 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20d86678-6587-4ea6-8303-1865a0cb510c")
+	)
+	(wire
+		(pts
+			(xy 160.02 55.88) (xy 167.64 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2070,7 +1931,17 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 71.12) (xy 149.86 73.66)
+			(xy 148.59 121.92) (xy 152.4 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25d3b648-721d-4c40-aa08-540d21a57537")
+	)
+	(wire
+		(pts
+			(xy 129.54 73.66) (xy 129.54 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2080,7 +1951,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 48.26) (xy 128.27 48.26)
+			(xy 101.6 50.8) (xy 119.38 50.8)
 		)
 		(stroke
 			(width 0)
@@ -2090,7 +1961,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 68.58) (xy 149.86 71.12)
+			(xy 129.54 71.12) (xy 129.54 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2100,7 +1971,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 83.82) (xy 205.74 81.28)
+			(xy 185.42 86.36) (xy 185.42 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2110,7 +1981,47 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 53.34) (xy 135.89 48.26)
+			(xy 91.44 121.92) (xy 101.6 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "334d4819-093b-4923-b2a9-3da9568494f1")
+	)
+	(wire
+		(pts
+			(xy 101.6 129.54) (xy 101.6 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3456be51-5997-40a9-935a-6a99e47937b3")
+	)
+	(wire
+		(pts
+			(xy 144.78 132.08) (xy 144.78 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35491579-3291-45a5-a93d-b95ffae19ae7")
+	)
+	(wire
+		(pts
+			(xy 91.44 121.92) (xy 91.44 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39581b92-f46b-44ae-9df2-daf375b09dd7")
+	)
+	(wire
+		(pts
+			(xy 116.84 55.88) (xy 116.84 50.8)
 		)
 		(stroke
 			(width 0)
@@ -2120,7 +2031,17 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 63.5) (xy 190.5 63.5)
+			(xy 129.54 121.92) (xy 134.62 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f5e194b-37fe-4402-9941-b193adb327ba")
+	)
+	(wire
+		(pts
+			(xy 167.64 66.04) (xy 170.18 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2130,17 +2051,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 120.65) (xy 149.86 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "423b8ccd-0415-40f1-a6d7-d483bfcf5cb4")
-	)
-	(wire
-		(pts
-			(xy 190.5 73.66) (xy 205.74 73.66)
+			(xy 170.18 76.2) (xy 185.42 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2150,7 +2061,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 53.34) (xy 210.82 53.34)
+			(xy 185.42 55.88) (xy 190.5 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2160,7 +2071,27 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 63.5) (xy 200.66 63.5)
+			(xy 156.21 121.92) (xy 162.56 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50a5f842-db19-47c2-ac2f-c7ba3eb84ea3")
+	)
+	(wire
+		(pts
+			(xy 162.56 119.38) (xy 162.56 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "513985fe-d327-4972-aa84-704a6d90d79d")
+	)
+	(wire
+		(pts
+			(xy 177.8 66.04) (xy 180.34 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2170,17 +2101,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 120.65) (xy 149.86 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54ecd72e-2fdc-4a15-9b0b-a323a92d9c32")
-	)
-	(wire
-		(pts
-			(xy 180.34 53.34) (xy 180.34 63.5)
+			(xy 160.02 55.88) (xy 160.02 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2190,17 +2111,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 120.65) (xy 139.7 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58b68cde-fd37-4f19-91d1-23c4de331f35")
-	)
-	(wire
-		(pts
-			(xy 165.1 58.42) (xy 172.72 58.42)
+			(xy 144.78 60.96) (xy 152.4 60.96)
 		)
 		(stroke
 			(width 0)
@@ -2210,7 +2121,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 63.5) (xy 193.04 63.5)
+			(xy 170.18 66.04) (xy 172.72 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2220,27 +2131,17 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 120.65) (xy 132.08 128.27)
+			(xy 91.44 119.38) (xy 91.44 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "605e7214-1ac1-4d1b-93ef-bf7a1996e816")
+		(uuid "64040e70-416b-40d4-b8c7-1ee2cc4ba52f")
 	)
 	(wire
 		(pts
-			(xy 132.08 133.35) (xy 132.08 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63212335-a300-4dbd-8b53-0c7ae9a683e1")
-	)
-	(wire
-		(pts
-			(xy 215.9 53.34) (xy 215.9 63.5)
+			(xy 195.58 55.88) (xy 195.58 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2250,7 +2151,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 53.34) (xy 180.34 53.34)
+			(xy 144.78 55.88) (xy 160.02 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2260,7 +2161,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 53.34) (xy 205.74 53.34)
+			(xy 180.34 55.88) (xy 185.42 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2270,7 +2171,17 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 71.12) (xy 154.94 71.12)
+			(xy 148.59 119.38) (xy 148.59 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72b1c238-304a-476f-8102-553dd5ca7c2f")
+	)
+	(wire
+		(pts
+			(xy 129.54 73.66) (xy 134.62 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2280,7 +2191,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 50.8) (xy 226.06 53.34)
+			(xy 205.74 53.34) (xy 205.74 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2290,7 +2201,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 60.96) (xy 102.87 58.42)
+			(xy 83.82 63.5) (xy 83.82 60.96)
 		)
 		(stroke
 			(width 0)
@@ -2300,7 +2211,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 48.26) (xy 177.8 53.34)
+			(xy 157.48 50.8) (xy 157.48 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2310,37 +2221,27 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 138.43) (xy 111.76 140.97)
+			(xy 144.78 121.92) (xy 148.59 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "76a30539-75d0-4f17-8a33-305e4e610dd1")
+		(uuid "778f725b-713e-42e7-b48e-143bddd04ab3")
 	)
 	(wire
 		(pts
-			(xy 96.52 120.65) (xy 73.66 120.65)
+			(xy 144.78 139.7) (xy 144.78 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7bcee495-4619-4761-b219-7106e635ac60")
+		(uuid "78a343ef-1b71-4fb9-ba4b-59daf9131c14")
 	)
 	(wire
 		(pts
-			(xy 139.7 118.11) (xy 139.7 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7cbf92ee-a692-42a8-aba2-db62c5c63ed1")
-	)
-	(wire
-		(pts
-			(xy 102.87 48.26) (xy 85.09 48.26)
+			(xy 83.82 50.8) (xy 76.2 50.8)
 		)
 		(stroke
 			(width 0)
@@ -2350,7 +2251,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 68.58) (xy 154.94 71.12)
+			(xy 134.62 71.12) (xy 134.62 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2360,17 +2261,17 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 130.81) (xy 111.76 130.81)
+			(xy 162.56 121.92) (xy 162.56 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8908bea2-df4f-4e9d-902b-edc12019e6f4")
+		(uuid "86c15509-9caf-4690-8e16-37276737ae8c")
 	)
 	(wire
 		(pts
-			(xy 128.27 45.72) (xy 128.27 48.26)
+			(xy 109.22 48.26) (xy 109.22 50.8)
 		)
 		(stroke
 			(width 0)
@@ -2380,7 +2281,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 53.34) (xy 218.44 50.8)
+			(xy 198.12 55.88) (xy 198.12 53.34)
 		)
 		(stroke
 			(width 0)
@@ -2390,47 +2291,17 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 120.65) (xy 96.52 128.27)
+			(xy 144.78 121.92) (xy 144.78 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8f502326-2b2b-4946-b3b6-3336f8d9c5b8")
+		(uuid "95084fb9-81ea-4919-827f-5cb852373f07")
 	)
 	(wire
 		(pts
-			(xy 127 120.65) (xy 132.08 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92b987d4-78c7-4482-98cd-ed3923338e60")
-	)
-	(wire
-		(pts
-			(xy 149.86 118.11) (xy 149.86 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98885ba7-0eb9-4de0-bb10-1b787967551d")
-	)
-	(wire
-		(pts
-			(xy 111.76 130.81) (xy 111.76 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9be452dd-2069-49fd-bcbc-3242d4126787")
-	)
-	(wire
-		(pts
-			(xy 137.16 68.58) (xy 137.16 71.12)
+			(xy 116.84 71.12) (xy 116.84 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2440,17 +2311,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 130.81) (xy 111.76 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ec0f2be-3c09-444a-8cb6-3b14e1e2f309")
-	)
-	(wire
-		(pts
-			(xy 193.04 53.34) (xy 200.66 53.34)
+			(xy 172.72 55.88) (xy 180.34 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2460,7 +2321,17 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 68.58) (xy 215.9 73.66)
+			(xy 132.08 127) (xy 132.08 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b28bb8eb-3d6e-4a04-ad53-51e7f83365ca")
+	)
+	(wire
+		(pts
+			(xy 195.58 71.12) (xy 195.58 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2470,7 +2341,17 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 50.8) (xy 210.82 53.34)
+			(xy 152.4 121.92) (xy 152.4 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5b013de-df97-42b0-b887-fd7b2dbe523b")
+	)
+	(wire
+		(pts
+			(xy 190.5 53.34) (xy 190.5 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2480,7 +2361,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 48.26) (xy 120.65 48.26)
+			(xy 93.98 50.8) (xy 101.6 50.8)
 		)
 		(stroke
 			(width 0)
@@ -2490,7 +2371,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 53.34) (xy 139.7 53.34)
+			(xy 116.84 55.88) (xy 119.38 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2500,7 +2381,17 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 48.26) (xy 102.87 53.34)
+			(xy 101.6 121.92) (xy 114.3 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5fcb4cf-67ca-463e-bf3c-14c04bdb0771")
+	)
+	(wire
+		(pts
+			(xy 83.82 50.8) (xy 83.82 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2510,17 +2401,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 120.65) (xy 96.52 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6d9e88b-51f7-448d-bd9c-5276ca5fe366")
-	)
-	(wire
-		(pts
-			(xy 120.65 53.34) (xy 120.65 48.26)
+			(xy 101.6 55.88) (xy 101.6 50.8)
 		)
 		(stroke
 			(width 0)
@@ -2530,7 +2411,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 66.04) (xy 205.74 76.2)
+			(xy 185.42 68.58) (xy 185.42 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2540,7 +2421,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 48.26) (xy 168.91 48.26)
+			(xy 144.78 50.8) (xy 147.32 50.8)
 		)
 		(stroke
 			(width 0)
@@ -2550,17 +2431,17 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 133.35) (xy 96.52 140.97)
+			(xy 156.21 119.38) (xy 156.21 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dfc42394-feec-45d1-a773-793dc8117840")
+		(uuid "e05dfc9e-bf1a-4cf0-b05b-5f5d5af51343")
 	)
 	(wire
 		(pts
-			(xy 210.82 53.34) (xy 215.9 53.34)
+			(xy 190.5 55.88) (xy 195.58 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2570,27 +2451,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 128.27) (xy 121.92 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2aa73b3-fe3f-4732-b97c-edfcdf93dc9f")
-	)
-	(wire
-		(pts
-			(xy 128.27 48.26) (xy 135.89 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2da1a54-ba27-4d2f-b9a2-c1043593c415")
-	)
-	(wire
-		(pts
-			(xy 173.99 48.26) (xy 177.8 48.26)
+			(xy 152.4 50.8) (xy 157.48 50.8)
 		)
 		(stroke
 			(width 0)
@@ -2600,7 +2461,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 53.34) (xy 205.74 60.96)
+			(xy 185.42 55.88) (xy 185.42 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2610,17 +2471,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 120.65) (xy 111.76 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7b2d1bc-43da-4afd-8bea-8dda9ef2f545")
-	)
-	(wire
-		(pts
-			(xy 218.44 53.34) (xy 226.06 53.34)
+			(xy 198.12 55.88) (xy 205.74 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2630,7 +2481,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 63.5) (xy 190.5 66.04)
+			(xy 170.18 66.04) (xy 170.18 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2640,7 +2491,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 58.42) (xy 172.72 73.66)
+			(xy 152.4 60.96) (xy 152.4 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2650,7 +2501,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 68.58) (xy 226.06 73.66)
+			(xy 205.74 71.12) (xy 205.74 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2660,17 +2511,37 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 48.26) (xy 139.7 48.26)
+			(xy 152.4 121.92) (xy 156.21 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f30916b9-8ece-4325-bc3f-e4fe5f20af19")
+		(uuid "ef911201-753a-4f75-b33e-83dd800e8e45")
 	)
 	(wire
 		(pts
-			(xy 120.65 60.96) (xy 120.65 58.42)
+			(xy 139.7 121.92) (xy 144.78 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f04e7af6-516a-4dc8-b306-d5951406e18e")
+	)
+	(wire
+		(pts
+			(xy 144.78 129.54) (xy 144.78 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1ad4fd3-c09a-406d-b3e9-d718f4346331")
+	)
+	(wire
+		(pts
+			(xy 101.6 63.5) (xy 101.6 60.96)
 		)
 		(stroke
 			(width 0)
@@ -2680,7 +2551,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 48.26) (xy 107.95 48.26)
+			(xy 83.82 50.8) (xy 88.9 50.8)
 		)
 		(stroke
 			(width 0)
@@ -2690,7 +2561,7 @@
 	)
 	(hierarchical_label "HV+"
 		(shape input)
-		(at 85.09 48.26 180)
+		(at 76.2 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2699,20 +2570,9 @@
 		)
 		(uuid "4eb7d007-26f4-4d40-9d2b-471972f4548b")
 	)
-	(hierarchical_label "HV+"
-		(shape input)
-		(at 73.66 120.65 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "bd97cba7-e0da-4c3c-9bf9-e64115e25e2f")
-	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 210.82 50.8 0)
+		(at 190.5 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2722,7 +2582,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058bfedca")
 		(property "Reference" "#FLG02"
-			(at 210.82 48.895 0)
+			(at 190.5 51.435 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2733,7 +2593,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 210.82 46.99 0)
+			(at 190.5 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2743,7 +2603,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 210.82 50.8 0)
+			(at 190.5 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2754,7 +2614,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.82 50.8 0)
+			(at 190.5 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2765,7 +2625,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 210.82 50.8 0)
+			(at 190.5 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2788,7 +2648,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 128.27 45.72 0)
+		(at 109.22 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2798,7 +2658,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058bfeeda")
 		(property "Reference" "#FLG01"
-			(at 128.27 43.815 0)
+			(at 109.22 46.355 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2809,7 +2669,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 128.27 41.91 0)
+			(at 109.22 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2819,7 +2679,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.27 45.72 0)
+			(at 109.22 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2830,7 +2690,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 45.72 0)
+			(at 109.22 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2841,7 +2701,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 128.27 45.72 0)
+			(at 109.22 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2864,7 +2724,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 226.06 73.66 0)
+		(at 205.74 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2874,7 +2734,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c300ed")
 		(property "Reference" "#PWR064"
-			(at 226.06 80.01 0)
+			(at 205.74 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2885,7 +2745,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 226.06 77.47 0)
+			(at 205.74 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2895,7 +2755,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 226.06 73.66 0)
+			(at 205.74 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2905,7 +2765,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 73.66 0)
+			(at 205.74 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2915,7 +2775,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 226.06 73.66 0)
+			(at 205.74 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2938,7 +2798,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 215.9 73.66 0)
+		(at 195.58 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2948,7 +2808,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c300f3")
 		(property "Reference" "#PWR062"
-			(at 215.9 80.01 0)
+			(at 195.58 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2959,7 +2819,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 215.9 77.47 0)
+			(at 195.58 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2969,7 +2829,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 215.9 73.66 0)
+			(at 195.58 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2979,7 +2839,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 73.66 0)
+			(at 195.58 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2989,7 +2849,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 215.9 73.66 0)
+			(at 195.58 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3012,7 +2872,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 205.74 83.82 0)
+		(at 185.42 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3022,7 +2882,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c300f9")
 		(property "Reference" "#PWR061"
-			(at 205.74 90.17 0)
+			(at 185.42 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3033,7 +2893,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 205.74 87.63 0)
+			(at 185.42 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3043,7 +2903,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 83.82 0)
+			(at 185.42 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3053,7 +2913,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 83.82 0)
+			(at 185.42 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3063,7 +2923,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 205.74 83.82 0)
+			(at 185.42 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3086,7 +2946,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 120.65 60.96 0)
+		(at 101.6 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3096,7 +2956,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c30106")
 		(property "Reference" "#PWR058"
-			(at 120.65 67.31 0)
+			(at 101.6 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3107,7 +2967,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 64.77 0)
+			(at 101.6 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3117,7 +2977,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 60.96 0)
+			(at 101.6 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3127,7 +2987,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 60.96 0)
+			(at 101.6 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3137,7 +2997,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 120.65 60.96 0)
+			(at 101.6 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3160,7 +3020,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 149.86 73.66 0)
+		(at 129.54 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3170,7 +3030,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c3010c")
 		(property "Reference" "#PWR059"
-			(at 149.86 80.01 0)
+			(at 129.54 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3181,7 +3041,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 149.86 77.47 0)
+			(at 129.54 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3191,7 +3051,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 149.86 73.66 0)
+			(at 129.54 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3201,7 +3061,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 73.66 0)
+			(at 129.54 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3211,7 +3071,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 149.86 73.66 0)
+			(at 129.54 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3234,7 +3094,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 102.87 60.96 0)
+		(at 83.82 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3244,7 +3104,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c30112")
 		(property "Reference" "#PWR057"
-			(at 102.87 67.31 0)
+			(at 83.82 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3255,7 +3115,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 102.87 64.77 0)
+			(at 83.82 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3265,7 +3125,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 102.87 60.96 0)
+			(at 83.82 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3275,7 +3135,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 60.96 0)
+			(at 83.82 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3285,7 +3145,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 102.87 60.96 0)
+			(at 83.82 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3308,7 +3168,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 226.06 50.8 0)
+		(at 162.56 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3318,7 +3178,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c30118")
 		(property "Reference" "#PWR063"
-			(at 226.06 54.61 0)
+			(at 162.56 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3329,7 +3189,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 226.06 47.244 0)
+			(at 162.56 115.824 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3339,7 +3199,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 226.06 50.8 0)
+			(at 162.56 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3349,7 +3209,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 50.8 0)
+			(at 162.56 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3359,7 +3219,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 226.06 50.8 0)
+			(at 162.56 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3382,7 +3242,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 226.06 66.04 0)
+		(at 205.74 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3392,7 +3252,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c3013a")
 		(property "Reference" "C23"
-			(at 226.568 64.262 0)
+			(at 206.248 66.802 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3403,7 +3263,7 @@
 			)
 		)
 		(property "Value" "10µF"
-			(at 226.568 67.818 0)
+			(at 206.248 70.358 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3414,7 +3274,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:C_0805_2012"
-			(at 226.06 66.04 0)
+			(at 205.74 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3425,7 +3285,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 66.04 0)
+			(at 205.74 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3436,7 +3296,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 226.06 76.2 0)
+			(at 205.74 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3447,7 +3307,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 60.96 138.43 0)
+			(at 40.64 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3458,7 +3318,7 @@
 			)
 		)
 		(property "PartNumber" "GRM21BR61E106KA73L"
-			(at 60.96 138.43 0)
+			(at 40.64 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3469,7 +3329,7 @@
 			)
 		)
 		(property "Remarks" "25V, X5R"
-			(at 228.6 69.85 0)
+			(at 208.28 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3480,7 +3340,7 @@
 			)
 		)
 		(property "LCSC" "C84416"
-			(at 226.06 66.04 0)
+			(at 205.74 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3507,7 +3367,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 215.9 66.04 0)
+		(at 195.58 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3517,7 +3377,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c30141")
 		(property "Reference" "C21"
-			(at 216.408 64.262 0)
+			(at 196.088 66.802 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3528,7 +3388,7 @@
 			)
 		)
 		(property "Value" "10µF"
-			(at 216.408 67.818 0)
+			(at 196.088 70.358 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3539,7 +3399,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:C_0805_2012"
-			(at 215.9 66.04 0)
+			(at 195.58 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3550,7 +3410,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 66.04 0)
+			(at 195.58 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3561,7 +3421,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 215.9 76.2 0)
+			(at 195.58 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3572,7 +3432,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 60.96 138.43 0)
+			(at 40.64 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3583,7 +3443,7 @@
 			)
 		)
 		(property "PartNumber" "GRM21BR61E106KA73L"
-			(at 60.96 138.43 0)
+			(at 40.64 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3594,7 +3454,7 @@
 			)
 		)
 		(property "Remarks" "25V, X5R"
-			(at 218.44 69.85 0)
+			(at 198.12 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3605,7 +3465,7 @@
 			)
 		)
 		(property "LCSC" "C84416"
-			(at 215.9 66.04 0)
+			(at 195.58 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3632,7 +3492,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 171.45 48.26 90)
+		(at 149.86 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3642,7 +3502,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c30156")
 		(property "Reference" "C20"
-			(at 169.672 47.752 0)
+			(at 148.082 50.292 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3653,7 +3513,7 @@
 			)
 		)
 		(property "Value" "2.2nF"
-			(at 173.228 47.752 0)
+			(at 151.638 50.292 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3664,7 +3524,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:C_0603_1608"
-			(at 171.45 48.26 0)
+			(at 149.86 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3675,7 +3535,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 48.26 0)
+			(at 149.86 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3686,7 +3546,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 181.61 48.26 0)
+			(at 160.02 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3697,7 +3557,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 227.33 166.37 0)
+			(at 205.74 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3708,7 +3568,7 @@
 			)
 		)
 		(property "PartNumber" ""
-			(at 227.33 166.37 0)
+			(at 205.74 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3719,7 +3579,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 171.45 48.26 0)
+			(at 149.86 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3730,7 +3590,7 @@
 			)
 		)
 		(property "Remarks" ""
-			(at 171.45 48.26 0)
+			(at 149.86 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3757,7 +3617,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 102.87 55.88 0)
+		(at 83.82 58.42 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3768,7 +3628,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c3015d")
 		(property "Reference" "C18"
-			(at 102.235 53.975 0)
+			(at 83.185 56.515 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3779,7 +3639,7 @@
 			)
 		)
 		(property "Value" "1µF"
-			(at 102.235 57.785 0)
+			(at 83.185 60.325 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3790,7 +3650,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:C_0805_2012"
-			(at 102.87 55.88 0)
+			(at 83.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3801,7 +3661,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 55.88 0)
+			(at 83.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3812,7 +3672,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 102.87 66.04 0)
+			(at 83.82 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3823,7 +3683,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 163.83 125.73 0)
+			(at 144.78 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3834,7 +3694,7 @@
 			)
 		)
 		(property "PartNumber" "CL21Y105KCYVPNE"
-			(at 163.83 125.73 0)
+			(at 144.78 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3845,7 +3705,7 @@
 			)
 		)
 		(property "Remarks" "100V, X7S"
-			(at 191.77 124.46 0)
+			(at 172.72 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3856,7 +3716,7 @@
 			)
 		)
 		(property "LCSC" "C3887708"
-			(at 102.87 55.88 0)
+			(at 83.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3883,7 +3743,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 120.65 55.88 0)
+		(at 101.6 58.42 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3894,7 +3754,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c30164")
 		(property "Reference" "C19"
-			(at 120.015 53.975 0)
+			(at 100.965 56.515 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3905,7 +3765,7 @@
 			)
 		)
 		(property "Value" "4.7µF"
-			(at 120.015 57.785 0)
+			(at 100.965 60.325 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3916,7 +3776,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:C_1210_3225"
-			(at 120.65 55.88 0)
+			(at 101.6 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3927,7 +3787,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 55.88 0)
+			(at 101.6 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3938,7 +3798,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 120.65 66.04 0)
+			(at 101.6 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3949,7 +3809,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 196.85 125.73 0)
+			(at 177.8 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3960,7 +3820,7 @@
 			)
 		)
 		(property "PartNumber" "GRJ32DC72A475KE11L"
-			(at 196.85 125.73 0)
+			(at 177.8 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3971,7 +3831,7 @@
 			)
 		)
 		(property "Remarks" "100V, X7S"
-			(at 224.79 124.46 0)
+			(at 205.74 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3982,7 +3842,7 @@
 			)
 		)
 		(property "LCSC" "C710758"
-			(at 120.65 55.88 0)
+			(at 101.6 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4009,7 +3869,7 @@
 	)
 	(symbol
 		(lib_id "Device:L_Small")
-		(at 110.49 48.26 90)
+		(at 91.44 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4019,7 +3879,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c3016b")
 		(property "Reference" "L2"
-			(at 110.49 46.482 90)
+			(at 91.44 49.022 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4029,7 +3889,7 @@
 			)
 		)
 		(property "Value" "4.7µH"
-			(at 110.49 49.784 90)
+			(at 91.44 52.324 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4039,7 +3899,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
-			(at 110.49 48.26 90)
+			(at 91.44 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4050,7 +3910,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 48.26 90)
+			(at 91.44 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4060,7 +3920,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 110.49 48.26 0)
+			(at 91.44 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4070,7 +3930,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 166.37 116.84 0)
+			(at 147.32 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4081,7 +3941,7 @@
 			)
 		)
 		(property "PartNumber" "LQM21PN4R7NGRD"
-			(at 166.37 116.84 0)
+			(at 147.32 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4092,7 +3952,7 @@
 			)
 		)
 		(property "LCSC" "C397305"
-			(at 110.49 48.26 90)
+			(at 91.44 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4119,7 +3979,7 @@
 	)
 	(symbol
 		(lib_id "Device:L_Small")
-		(at 190.5 53.34 90)
+		(at 170.18 55.88 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4129,7 +3989,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c30191")
 		(property "Reference" "L3"
-			(at 190.5 51.562 90)
+			(at 170.18 54.102 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4138,8 +3998,8 @@
 				)
 			)
 		)
-		(property "Value" "47µH"
-			(at 190.5 54.864 90)
+		(property "Value" "100µH"
+			(at 170.18 57.404 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4149,7 +4009,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_Bourns-SRN4018"
-			(at 190.5 53.34 90)
+			(at 170.18 55.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4160,7 +4020,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 53.34 90)
+			(at 170.18 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4170,7 +4030,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 190.5 53.34 0)
+			(at 170.18 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4180,7 +4040,7 @@
 			)
 		)
 		(property "Manufacturer" "Bourns"
-			(at 190.5 53.34 0)
+			(at 170.18 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4190,8 +4050,8 @@
 				)
 			)
 		)
-		(property "PartNumber" "SRN4018-470M"
-			(at 190.5 53.34 0)
+		(property "PartNumber" "SRN4018-101M"
+			(at 170.18 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4201,8 +4061,8 @@
 				)
 			)
 		)
-		(property "Alternative" "Taiyo Yuden LSXND4040TKL470MDG"
-			(at 190.5 53.34 0)
+		(property "Alternative" "Taiyo Yuden LSXND4040TKL101MDG"
+			(at 170.18 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4213,7 +4073,7 @@
 			)
 		)
 		(property "Remarks" ""
-			(at 190.5 53.34 0)
+			(at 170.18 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4223,8 +4083,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C6079753"
-			(at 190.5 53.34 90)
+		(property "LCSC" "C5753470"
+			(at 170.18 55.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4251,1021 +4111,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 111.76 125.73 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005da192e6")
-		(property "Reference" "R64"
-			(at 109.855 125.73 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "47k"
-			(at 114.3 125.73 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
-			(at 111.76 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 111.76 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 111.76 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Remarks" "1%"
-			(at 111.76 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 111.76 125.73 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PartNumber" "RC0603FR-0747KL"
-			(at 111.76 125.73 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "35ca9aa8-1a93-43fb-a1ca-0c5d2efff33c")
-		)
-		(pin "2"
-			(uuid "e4ee4daa-c805-4193-b2ff-0e9152f12535")
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
-					(reference "R64")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 111.76 140.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005da192ec")
-		(property "Reference" "#PWR090"
-			(at 111.76 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 111.76 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 111.76 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 111.76 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8e7cf701-7fb7-497a-9999-b2ba63db16c4")
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
-					(reference "#PWR090")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 132.08 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005da192f5")
-		(property "Reference" "C41"
-			(at 132.715 128.905 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7µF"
-			(at 132.715 132.715 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
-			(at 132.08 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.08 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 132.08 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at -71.12 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PartNumber" "CL10A475KA8NQNC"
-			(at -71.12 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Remarks" "25V, X5R"
-			(at -15.24 265.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "LCSC" "C69335"
-			(at 132.08 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "86311ea4-725f-446a-88cf-2023e7fd099e")
-		)
-		(pin "2"
-			(uuid "a053f248-2daa-4eb5-8011-613da03fb2ac")
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
-					(reference "C41")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 132.08 140.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005da192fb")
-		(property "Reference" "#PWR091"
-			(at 132.08 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 132.08 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 132.08 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.08 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 132.08 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2bb304ac-5b0b-41e5-b8c7-2770845e316a")
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
-					(reference "#PWR091")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 152.4 120.65 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005da19303")
-		(property "Reference" "TP4"
-			(at 160.02 120.65 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1.5mm"
-			(at 152.6794 124.5362 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 152.4 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 152.4 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "+info"
-			(at 86.36 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 152.4 120.65 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "42ff00ed-81a9-48c0-91a1-bb04bbd816f4")
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
-					(reference "TP4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Zener_Small")
-		(at 111.76 135.89 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005da1930d")
-		(property "Reference" "D5"
-			(at 113.7666 134.7216 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "12V"
-			(at 113.7666 137.033 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "LibreSolar:D_SOT-23_ANK"
-			(at 111.76 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Zener diode, small symbol"
-			(at 111.76 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "ON Semiconductor"
-			(at -40.64 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PartNumber" "SZBZX84C12LT3G"
-			(at -40.64 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Remarks" "Alternative: Diodes Inc. BZX84C12-7-F"
-			(at -40.64 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C896932"
-			(at 111.76 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4ccffc18-731f-4858-93f2-3e4487aaecef")
-		)
-		(pin "2"
-			(uuid "6500ac06-a766-4b1e-b591-50a031f64700")
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
-					(reference "D5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_BJT:BC846")
-		(at 121.92 123.19 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005da19315")
-		(property "Reference" "T10"
-			(at 120.015 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BC846B"
-			(at 121.92 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "LibreSolar:SOT-23"
-			(at 123.825 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 121.92 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" ""
-			(at 121.92 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "ON Semiconductor"
-			(at 259.08 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PartNumber" "BC846BLT1G"
-			(at 259.08 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C82477"
-			(at 121.92 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ac0263c4-ac92-401e-b932-5bd7ab30706e")
-		)
-		(pin "3"
-			(uuid "c8820a40-b224-4417-98d7-b9600a1b8924")
-		)
-		(pin "2"
-			(uuid "a8a9550a-529f-46ba-b93e-d1d95a1617a5")
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
-					(reference "T10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 96.52 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005da1931f")
-		(property "Reference" "C40"
-			(at 97.155 128.905 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1µF"
-			(at 97.155 132.715 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
-			(at 96.52 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 96.52 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 43.18 278.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PartNumber" "CL10B105KB8NQNC"
-			(at 43.18 278.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Remarks" "50V, X7R"
-			(at 43.18 278.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C5199872"
-			(at 96.52 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ed4aac6c-0b3b-491d-ad5e-345990dfda65")
-		)
-		(pin "2"
-			(uuid "d94abbc0-f1a3-4253-bc77-9294dd70ec85")
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
-					(reference "C40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 96.52 140.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005da19330")
-		(property "Reference" "#PWR087"
-			(at 96.52 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 96.52 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 96.52 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b860a160-5b08-478f-98a4-c51498a4ff55")
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
-					(reference "#PWR087")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+12V")
-		(at 149.86 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005da1933f")
-		(property "Reference" "#PWR092"
-			(at 149.86 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+12V"
-			(at 150.241 113.7158 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 149.86 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 149.86 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 149.86 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "89dd61f7-bada-49b2-8e5f-c4cd6879247a")
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
-					(reference "#PWR092")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 205.74 78.74 0)
+		(at 185.42 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5275,7 +4121,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005da2e8f0")
 		(property "Reference" "R24"
-			(at 203.835 78.74 90)
+			(at 183.515 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5284,8 +4130,8 @@
 				)
 			)
 		)
-		(property "Value" "68k"
-			(at 207.645 78.74 90)
+		(property "Value" "56k"
+			(at 187.325 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5295,7 +4141,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:R_0603_1608"
-			(at 205.74 78.74 0)
+			(at 185.42 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5306,7 +4152,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 78.74 0)
+			(at 185.42 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5317,7 +4163,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 205.74 78.74 0)
+			(at 185.42 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5328,7 +4174,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 60.96 154.94 0)
+			(at 40.64 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5338,8 +4184,8 @@
 				)
 			)
 		)
-		(property "PartNumber" "RC0603FR-0768KL"
-			(at 60.96 154.94 0)
+		(property "PartNumber" "RC0603FR-0756KL"
+			(at 40.64 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5350,7 +4196,7 @@
 			)
 		)
 		(property "Remarks" "1%"
-			(at 205.74 78.74 0)
+			(at 185.42 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5361,7 +4207,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 205.74 78.74 90)
+			(at 185.42 81.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5388,7 +4234,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 205.74 63.5 0)
+		(at 185.42 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5398,7 +4244,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005da2e8f1")
 		(property "Reference" "R23"
-			(at 203.835 63.5 90)
+			(at 183.515 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5407,8 +4253,8 @@
 				)
 			)
 		)
-		(property "Value" "120k"
-			(at 207.645 63.5 90)
+		(property "Value" "510k"
+			(at 187.325 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5418,7 +4264,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:R_0603_1608"
-			(at 205.74 63.5 0)
+			(at 185.42 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5429,7 +4275,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 63.5 0)
+			(at 185.42 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5440,7 +4286,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 205.74 63.5 0)
+			(at 185.42 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5451,7 +4297,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 60.96 129.54 0)
+			(at 40.64 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5461,8 +4307,8 @@
 				)
 			)
 		)
-		(property "PartNumber" "RC0603FR-07120KL"
-			(at 60.96 129.54 0)
+		(property "PartNumber" "RC0603FR-07510KL"
+			(at 40.64 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5473,7 +4319,7 @@
 			)
 		)
 		(property "Remarks" "1%"
-			(at 205.74 63.5 0)
+			(at 185.42 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5484,7 +4330,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 205.74 63.5 90)
+			(at 185.42 66.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5510,84 +4356,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 139.7 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005e2aa295")
-		(property "Reference" "#FLG0101"
-			(at 139.7 116.205 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 139.7 113.7158 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 139.7 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 139.7 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "110ef7ff-478d-40a6-b256-0c7b6fd21b5b")
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
-					(reference "#FLG0101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 218.44 50.8 0)
+		(at 198.12 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5597,7 +4367,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005f414300")
 		(property "Reference" "TP11"
-			(at 218.44 45.72 0)
+			(at 198.12 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5607,7 +4377,7 @@
 			)
 		)
 		(property "Value" "1.5mm"
-			(at 222.3262 50.5206 0)
+			(at 202.0062 53.0606 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5619,7 +4389,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 223.52 50.8 0)
+			(at 203.2 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5630,7 +4400,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 50.8 0)
+			(at 203.2 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5641,7 +4411,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 218.44 50.8 0)
+			(at 198.12 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5651,7 +4421,7 @@
 			)
 		)
 		(property "Config" "+info"
-			(at 147.32 116.84 0)
+			(at 127 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5662,7 +4432,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 218.44 50.8 0)
+			(at 198.12 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5685,9 +4455,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 185.42 63.5 90)
-		(mirror x)
+		(lib_id "Device:C_Small")
+		(at 152.4 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5695,29 +4464,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "79903c94-cf3d-4fca-b9f5-f38e2fa0c3fe")
-		(property "Reference" "R26"
-			(at 185.42 61.595 90)
+		(uuid "0021a183-b16b-4375-9157-a5e46d1b5c79")
+		(property "Reference" "C41"
+			(at 152.908 125.222 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "100k"
-			(at 185.42 65.405 90)
+		(property "Value" "10µF"
+			(at 152.908 128.778 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
-			(at 185.42 63.5 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 152.4 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5728,7 +4499,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 185.42 63.5 0)
+			(at 152.4 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5738,8 +4509,8 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
-			(at 185.42 63.5 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 152.4 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5749,8 +4520,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
-			(at 261.62 -81.28 0)
+		(property "Manufacturer" ""
+			(at -2.54 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5760,8 +4531,8 @@
 				)
 			)
 		)
-		(property "PartNumber" "RC0603FR-07100KL"
-			(at 261.62 -81.28 0)
+		(property "PartNumber" ""
+			(at -2.54 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5771,8 +4542,8 @@
 				)
 			)
 		)
-		(property "Remarks" "1%"
-			(at 185.42 63.5 0)
+		(property "Remarks" ""
+			(at 154.94 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5783,7 +4554,1017 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 185.42 63.5 90)
+			(at 152.4 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "faf6ce15-0b7a-4812-8ccf-40e28383d588")
+		)
+		(pin "2"
+			(uuid "d7010ceb-c9f5-4d3b-8c05-5bea0795bef2")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
+					(reference "C41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Regulator_Switching:TPS560200")
+		(at 121.92 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "03780d45-bb94-478e-9173-85649d6765be")
+		(property "Reference" "U11"
+			(at 121.92 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS560200"
+			(at 121.92 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 123.19 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps560200.pdf"
+			(at 115.57 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "500mA, Synchronous Step-Down Converter With, Adjustable Output Voltage, 4.5-17V Input Voltage, SOT-23-5"
+			(at 121.92 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "d6b2d512-826d-400b-89f5-1b937d724e0b")
+		)
+		(pin "5"
+			(uuid "4fcac805-cb62-47b7-bdc6-a78e36901f8f")
+		)
+		(pin "2"
+			(uuid "13e2d6f0-2fa3-40d3-baa5-af076d1ff118")
+		)
+		(pin "3"
+			(uuid "64437a14-9c7e-45f5-9bc3-50f2f09a1791")
+		)
+		(pin "1"
+			(uuid "2a5ed82a-c709-413e-9433-49d135df8534")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
+					(reference "U11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 91.44 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "037dcfe4-98d1-4657-9664-6266e9ecdda3")
+		(property "Reference" "#PWR065"
+			(at 91.44 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 91.44 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 91.44 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a251603c-ed00-450d-bdb0-4d1f850f968f")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
+					(reference "#PWR065")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 101.6 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0ea0892b-380d-45a9-af78-74d34c7413e4")
+		(property "Reference" "C55"
+			(at 102.235 125.095 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 102.235 128.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LibreSolar:C_0603_1608"
+			(at 101.6 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 101.6 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 101.6 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15725"
+			(at 101.6 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "CL10B104KC8NNNC"
+			(at 101.6 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Remarks" "CL10B104KC8NNNC"
+			(at 101.6 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1ae2631-848a-4703-a27f-ee7036c98e5c")
+		)
+		(pin "2"
+			(uuid "48cd9fd7-8449-48a4-a030-5ea63cb9ba08")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
+					(reference "C55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 148.59 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2658f7c2-f17f-4551-96c9-f02766df0c02")
+		(property "Reference" "#FLG03"
+			(at 148.59 117.475 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 148.59 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 148.59 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d5392ba2-308a-48ff-9940-9fbd4ae1f66a")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 144.78 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "29b90fbc-f59a-473b-aeed-23a0cad94960")
+		(property "Reference" "R46"
+			(at 142.875 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "56k"
+			(at 146.685 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LibreSolar:R_0603_1608"
+			(at 144.78 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 144.78 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 0 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "RC0603FR-0756KL"
+			(at 0 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Remarks" "1%"
+			(at 144.78 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 144.78 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e034295-c9ab-4015-9bb9-f15c7c66a43d")
+		)
+		(pin "2"
+			(uuid "c6573d63-e1ce-4548-b428-a33791694cb6")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
+					(reference "R46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 205.74 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "495cc831-1341-4cfc-ae09-5a58d5bb97e7")
+		(property "Reference" "#PWR096"
+			(at 205.74 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+12V"
+			(at 206.121 48.9458 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d60bf7f-77d4-4ac0-a562-0d3cc6499edc")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
+					(reference "#PWR096")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 91.44 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4fb75cc1-9ef3-4752-9888-92ce0bc7f9e2")
+		(property "Reference" "C40"
+			(at 91.948 125.222 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10µF"
+			(at 91.948 128.778 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LibreSolar:C_0805_2012"
+			(at 91.44 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 91.44 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at -63.5 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "GRM21BR61E106KA73L"
+			(at -63.5 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Remarks" "25V, X5R"
+			(at 93.98 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C84416"
+			(at 91.44 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3c68097a-efbc-45c3-b382-d1681347d7bd")
+		)
+		(pin "2"
+			(uuid "289b6f95-95c5-48a1-9634-1a7c541a95e9")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
+					(reference "C40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 121.92 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6a1071b8-e7ca-4644-92de-bcd771ad67cf")
+		(property "Reference" "#PWR067"
+			(at 121.92 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 121.92 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 121.92 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "054bc5bb-4026-47a9-93a8-ed53dc0443c8")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
+					(reference "#PWR067")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 144.78 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "78ffff5d-e854-459e-8d6f-d57a31627b91")
+		(property "Reference" "R47"
+			(at 142.875 137.16 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "18k"
+			(at 146.685 137.16 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LibreSolar:R_0603_1608"
+			(at 144.78 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 144.78 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 0 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "RC0603FR-0718KL"
+			(at 0 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Remarks" "1%"
+			(at 144.78 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 144.78 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd0bce24-005a-4829-86ca-80d0e47a3ba0")
+		)
+		(pin "2"
+			(uuid "d37030c1-bd0c-4958-9cbf-2ac773918864")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
+					(reference "R47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 165.1 66.04 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "79903c94-cf3d-4fca-b9f5-f38e2fa0c3fe")
+		(property "Reference" "R26"
+			(at 165.1 64.135 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220k"
+			(at 165.1 67.945 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LibreSolar:R_0603_1608"
+			(at 165.1 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 165.1 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 241.3 -78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "RC0603FR-07220KL"
+			(at 241.3 -78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Remarks" "1%"
+			(at 165.1 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 165.1 66.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5810,7 +5591,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 137.16 66.04 180)
+		(at 116.84 68.58 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5820,7 +5601,7 @@
 		(dnp no)
 		(uuid "863097fe-c931-4bbd-99dc-714c64876419")
 		(property "Reference" "R28"
-			(at 139.065 66.04 90)
+			(at 118.745 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5829,8 +5610,8 @@
 				)
 			)
 		)
-		(property "Value" "10k"
-			(at 135.255 66.04 90)
+		(property "Value" "39k"
+			(at 114.935 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5840,7 +5621,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:R_0603_1608"
-			(at 137.16 66.04 0)
+			(at 116.84 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5851,7 +5632,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 66.04 0)
+			(at 116.84 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5862,7 +5643,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 137.16 66.04 0)
+			(at 116.84 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5873,7 +5654,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 281.94 -10.16 0)
+			(at 261.62 -7.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5883,8 +5664,8 @@
 				)
 			)
 		)
-		(property "PartNumber" "RC0603FR-0710KL"
-			(at 281.94 -10.16 0)
+		(property "PartNumber" "RC0603FR-0739KL"
+			(at 261.62 -7.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5895,7 +5676,7 @@
 			)
 		)
 		(property "Remarks" "1%"
-			(at 137.16 66.04 0)
+			(at 116.84 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5905,8 +5686,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
-			(at 137.16 66.04 90)
+		(property "LCSC" ""
+			(at 116.84 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5933,7 +5714,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 195.58 63.5 90)
+		(at 175.26 66.04 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5943,7 +5724,7 @@
 		(dnp no)
 		(uuid "954d2d15-942f-4e40-a29c-a60edd9a74c2")
 		(property "Reference" "C26"
-			(at 193.802 62.992 0)
+			(at 173.482 65.532 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5953,8 +5734,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2nF"
-			(at 197.358 62.992 0)
+		(property "Value" "3.3nF"
+			(at 177.038 65.532 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5965,7 +5746,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:C_0603_1608"
-			(at 195.58 63.5 0)
+			(at 175.26 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5976,7 +5757,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 63.5 0)
+			(at 175.26 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5987,7 +5768,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 205.74 63.5 0)
+			(at 185.42 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5998,7 +5779,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 251.46 181.61 0)
+			(at 231.14 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6009,7 +5790,7 @@
 			)
 		)
 		(property "PartNumber" ""
-			(at 251.46 181.61 0)
+			(at 231.14 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6020,7 +5801,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 195.58 63.5 0)
+			(at 175.26 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6031,7 +5812,7 @@
 			)
 		)
 		(property "Remarks" ""
-			(at 195.58 63.5 0)
+			(at 175.26 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6057,8 +5838,133 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 162.56 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b31deaa1-cde6-4691-bbe4-91986b2b56a4")
+		(property "Reference" "C42"
+			(at 163.068 125.222 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10µF"
+			(at 163.068 128.778 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 162.56 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 162.56 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 7.62 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" ""
+			(at 7.62 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Remarks" ""
+			(at 165.1 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 162.56 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "465e09d5-e547-4e7f-bfa0-c9b559ad2b7c")
+		)
+		(pin "2"
+			(uuid "851cf428-a58b-4dd8-9685-8ae0199cd722")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
+					(reference "C42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 137.16 71.12 0)
+		(at 116.84 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6068,7 +5974,7 @@
 		(dnp no)
 		(uuid "cd3db31d-1804-452a-ae88-1d9123cc51fc")
 		(property "Reference" "#PWR060"
-			(at 137.16 77.47 0)
+			(at 116.84 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6079,7 +5985,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 137.16 74.93 0)
+			(at 116.84 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6089,7 +5995,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 71.12 0)
+			(at 116.84 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6099,7 +6005,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 71.12 0)
+			(at 116.84 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6109,7 +6015,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 137.16 71.12 0)
+			(at 116.84 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6131,8 +6037,140 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:L_Small")
+		(at 137.16 121.92 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ce1b6a8e-ef80-48b8-843a-cea1fcacfd53")
+		(property "Reference" "L5"
+			(at 137.16 120.142 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10µH"
+			(at 137.16 123.444 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_Bourns-SRN4018"
+			(at 137.16 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
+			(at 137.16 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "PartNumber" "SRN4018-100M"
+			(at 137.16 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Alternative" "Taiyo Yuden LSXND4040TKL101MDG"
+			(at 137.16 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Remarks" ""
+			(at 137.16 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5753470"
+			(at 137.16 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da6fef96-df2e-4080-bc31-53dfc55b72b7")
+		)
+		(pin "2"
+			(uuid "01f6688e-c21d-4597-a6ed-44de5ae7f0b1")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
+					(reference "L5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Regulator_Switching:LM5164DDA")
-		(at 152.4 55.88 0)
+		(at 132.08 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6143,7 +6181,7 @@
 		(fields_autoplaced yes)
 		(uuid "d912e14b-81b0-4043-804b-0a4c7d8fd90d")
 		(property "Reference" "U4"
-			(at 152.4 40.64 0)
+			(at 132.08 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6153,7 +6191,7 @@
 			)
 		)
 		(property "Value" "LM5168"
-			(at 152.4 43.18 0)
+			(at 132.08 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6163,7 +6201,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias"
-			(at 153.67 67.31 0)
+			(at 133.35 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6174,7 +6212,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm5164.pdf?ts=1598311864250&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FLM5164%253FHQS%253DTI-null-null-octopart-df-pf-null-wwe"
-			(at 144.78 46.99 0)
+			(at 124.46 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6185,7 +6223,7 @@
 			)
 		)
 		(property "Description" "1A synchronous buck converter with ultra-low IQ, 6V - 100V input, adjustable output voltage, HSOP-8"
-			(at 152.4 55.88 0)
+			(at 132.08 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6196,7 +6234,7 @@
 			)
 		)
 		(property "PartNumber" "LM5168PDDAR"
-			(at 152.4 55.88 0)
+			(at 132.08 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6243,8 +6281,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 190.5 68.58 0)
+		(lib_id "power:+12V")
+		(at 91.44 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6252,31 +6290,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "dff50f26-2efd-4a31-a2d7-6d5ba7e0eb46")
-		(property "Reference" "C25"
-			(at 191.008 66.802 0)
+		(uuid "db3bd55a-ccd8-4f8f-953e-4fa5a2ba3e21")
+		(property "Reference" "#PWR097"
+			(at 91.44 123.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "150pF"
-			(at 191.008 70.358 0)
+		(property "Value" "+12V"
+			(at 91.821 114.9858 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
-			(at 190.5 68.58 0)
+		(property "Footprint" ""
+			(at 91.44 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6287,7 +6324,84 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 68.58 0)
+			(at 91.44 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 91.44 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd72a126-80a9-4c5e-b3dd-f1fad437950f")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
+					(reference "#PWR097")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 170.18 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dff50f26-2efd-4a31-a2d7-6d5ba7e0eb46")
+		(property "Reference" "C25"
+			(at 170.688 69.342 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "150pF"
+			(at 170.688 72.898 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LibreSolar:C_0603_1608"
+			(at 170.18 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6298,7 +6412,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 190.5 78.74 0)
+			(at 170.18 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6309,7 +6423,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 72.39 124.46 0)
+			(at 52.07 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6320,7 +6434,7 @@
 			)
 		)
 		(property "PartNumber" ""
-			(at 72.39 124.46 0)
+			(at 52.07 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6331,7 +6445,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 190.5 68.58 0)
+			(at 170.18 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6342,7 +6456,7 @@
 			)
 		)
 		(property "Remarks" ""
-			(at 190.5 68.58 0)
+			(at 170.18 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6362,6 +6476,401 @@
 			(project "spinvert-boost-4820"
 				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
 					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 162.56 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e4632c8a-8fa0-4382-862b-75cd93fa3868")
+		(property "Reference" "#PWR070"
+			(at 162.56 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 162.56 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 162.56 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "534a2c3e-f42b-4436-ae8d-7e320ba7ed3e")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
+					(reference "#PWR070")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 101.6 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f502a149-ba80-434b-8504-75b6d9cf9487")
+		(property "Reference" "#PWR066"
+			(at 101.6 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 101.6 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d3c5d5c-fd62-46f8-bb40-4b7ea1e2581e")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
+					(reference "#PWR066")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 144.78 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f7e17c6c-c77c-406b-b777-d284fd67f2f6")
+		(property "Reference" "#PWR068"
+			(at 144.78 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 144.78 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 144.78 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "28b32558-357d-4821-8a8f-599d4621cc11")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
+					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 156.21 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fd1ff616-97c1-49ed-b60d-b0d284d55c21")
+		(property "Reference" "TP14"
+			(at 156.21 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.5mm"
+			(at 160.0962 119.1006 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 161.29 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 156.21 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Config" "+info"
+			(at 85.09 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 156.21 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41709ced-455b-4341-8b98-6e8d8a6f5bfd")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
+					(reference "TP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 152.4 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ffd1fc85-2c1f-4669-aa43-3f33d84d9ba5")
+		(property "Reference" "#PWR069"
+			(at 152.4 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 152.4 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 152.4 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3ddbe778-3cb9-4464-9ac3-86bb5f9bfd2c")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058c18d5c"
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
