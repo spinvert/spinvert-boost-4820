@@ -470,174 +470,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D_Schottky_Small"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at -1.27 2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "D_Schottky_Small"
-				(at -7.112 -2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Schottky diode, small symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode Schottky"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_Schottky_Small_0_1"
-				(polyline
-					(pts
-						(xy -1.27 0.762) (xy -1.27 1.016) (xy -0.762 1.016) (xy -0.762 -1.016) (xy -0.254 -1.016) (xy -0.254 -0.762)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.762 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.016) (xy -0.762 0) (xy 0.762 1.016) (xy 0.762 -1.016)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Schottky_Small_1_1"
-				(pin passive line
-					(at -2.54 0 0)
-					(length 1.778)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 1.778)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:D_Small"
 			(pin_numbers
 				(hide yes)
@@ -2787,7 +2619,7 @@
 		(uuid "60690fec-f6c3-45a6-8e2b-e5dd5d73f9c6")
 	)
 	(junction
-		(at 121.92 63.5)
+		(at 149.86 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "63554a43-405e-4396-b81e-99ab9dbe4066")
@@ -2811,10 +2643,10 @@
 		(uuid "7da21475-7f52-4089-aae6-7554e6550660")
 	)
 	(junction
-		(at 132.08 76.2)
+		(at 149.86 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8a860d48-4309-4a62-b144-7b3336f70d96")
+		(uuid "82759016-5760-41ec-8a07-836e672f459c")
 	)
 	(junction
 		(at 109.22 63.5)
@@ -2847,13 +2679,7 @@
 		(uuid "a8ec2bbb-9673-4163-81f2-b33952ce1ef4")
 	)
 	(junction
-		(at 132.08 53.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b1a977f8-e289-45ff-b177-91955a9549a0")
-	)
-	(junction
-		(at 101.6 74.93)
+		(at 101.6 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b4088dce-7898-400a-8c13-6a2023469ca7")
@@ -2887,12 +2713,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c9af70b8-bbb9-4081-950d-ff052bb570aa")
-	)
-	(junction
-		(at 147.32 53.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d58cfc99-c12f-4e6a-bd12-64508fd70066")
 	)
 	(junction
 		(at 121.92 127)
@@ -2943,12 +2763,6 @@
 		(uuid "ed421ae9-680f-4b25-919a-958e222f2a26")
 	)
 	(junction
-		(at 121.92 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eea9a628-c8e8-4c13-8320-9e8994e6b3e7")
-	)
-	(junction
 		(at 58.42 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2959,12 +2773,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f42dcf22-1769-44ed-b123-6f8c71c20089")
-	)
-	(junction
-		(at 147.32 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f702205d-ef1c-47ed-818c-97e555ef3fd0")
 	)
 	(wire
 		(pts
@@ -2998,16 +2806,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 72.39) (xy 101.6 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0476949e-7c52-40a7-8e82-ef18b7516621")
-	)
-	(wire
-		(pts
 			(xy 58.42 63.5) (xy 48.26 63.5)
 		)
 		(stroke
@@ -3018,6 +2816,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 91.44) (xy 213.36 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "084c25a4-3aea-4dab-bc0f-7c45c333d206")
+	)
+	(wire
+		(pts
 			(xy 228.6 124.46) (xy 233.68 124.46)
 		)
 		(stroke
@@ -3025,16 +2833,6 @@
 			(type default)
 		)
 		(uuid "0c512714-27df-44dd-8ef2-f29e86acb2a3")
-	)
-	(wire
-		(pts
-			(xy 132.08 68.58) (xy 137.16 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c761272-71b3-4fa1-955f-eabee93acd8f")
 	)
 	(wire
 		(pts
@@ -3065,16 +2863,6 @@
 			(type default)
 		)
 		(uuid "0eb607fb-c332-4570-94e9-e9e4eddb4465")
-	)
-	(wire
-		(pts
-			(xy 132.08 45.72) (xy 137.16 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11e033d5-a8b8-4601-9e39-9f888e993c85")
 	)
 	(wire
 		(pts
@@ -3198,7 +2986,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 38.1) (xy 222.25 38.1)
+			(xy 149.86 38.1) (xy 222.25 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3268,7 +3056,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 76.2) (xy 129.54 76.2)
+			(xy 137.16 78.74) (xy 142.24 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3285,16 +3073,6 @@
 			(type default)
 		)
 		(uuid "31762214-0386-4cea-8ecb-65687f8bf7f9")
-	)
-	(wire
-		(pts
-			(xy 121.92 91.44) (xy 213.36 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "325de8ad-e079-48dc-9c2f-4d41a93b0ebe")
 	)
 	(wire
 		(pts
@@ -3438,16 +3216,6 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 68.58) (xy 147.32 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49bc784c-7f91-4116-8719-30eba29a20b8")
-	)
-	(wire
-		(pts
 			(xy 210.82 134.62) (xy 210.82 124.46)
 		)
 		(stroke
@@ -3505,16 +3273,6 @@
 			(type default)
 		)
 		(uuid "585eb5f9-054d-4752-acd7-8a3d71308709")
-	)
-	(wire
-		(pts
-			(xy 121.92 91.44) (xy 121.92 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "593650f4-122a-4975-97ae-4055e733fcc5")
 	)
 	(wire
 		(pts
@@ -3578,7 +3336,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 63.5) (xy 121.92 71.12)
+			(xy 149.86 63.5) (xy 149.86 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3588,7 +3346,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 63.5) (xy 109.22 63.5)
+			(xy 149.86 63.5) (xy 109.22 63.5)
 		)
 		(stroke
 			(width 0)
@@ -3598,7 +3356,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 53.34) (xy 157.48 53.34)
+			(xy 119.38 50.8) (xy 132.08 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3688,23 +3446,13 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 53.34) (xy 129.54 53.34)
+			(xy 137.16 50.8) (xy 142.24 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "85928458-6517-4d30-9a0f-c56101980dfd")
-	)
-	(wire
-		(pts
-			(xy 137.16 76.2) (xy 132.08 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86f5b6e4-d7f8-4d57-aa54-a27cde79ef3d")
 	)
 	(wire
 		(pts
@@ -3758,16 +3506,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 53.34) (xy 132.08 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e9ad309-f616-4c74-90d2-b4f1f22f651c")
-	)
-	(wire
-		(pts
 			(xy 210.82 124.46) (xy 210.82 116.84)
 		)
 		(stroke
@@ -3785,26 +3523,6 @@
 			(type default)
 		)
 		(uuid "90bf1558-2473-4458-8e36-762a8c5e5ecf")
-	)
-	(wire
-		(pts
-			(xy 142.24 45.72) (xy 147.32 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91b66ea4-2593-4c07-a74d-281e98f03536")
-	)
-	(wire
-		(pts
-			(xy 132.08 76.2) (xy 132.08 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9390bc94-9e2b-4b57-8e4b-5cebc87ea554")
 	)
 	(wire
 		(pts
@@ -3868,7 +3586,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 76.2) (xy 142.24 76.2)
+			(xy 119.38 78.74) (xy 132.08 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3948,7 +3666,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 38.1) (xy 121.92 48.26)
+			(xy 149.86 38.1) (xy 149.86 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3978,16 +3696,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 68.58) (xy 147.32 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af320625-b717-4204-bdb5-fda1d94a64a5")
-	)
-	(wire
-		(pts
 			(xy 101.6 67.31) (xy 101.6 63.5)
 		)
 		(stroke
@@ -4008,7 +3716,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 58.42) (xy 121.92 63.5)
+			(xy 149.86 55.88) (xy 149.86 63.5)
 		)
 		(stroke
 			(width 0)
@@ -4098,16 +3806,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 76.2) (xy 147.32 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c74e6fdc-fc19-43e7-a09f-126bc928a1ec")
-	)
-	(wire
-		(pts
 			(xy 124.46 149.86) (xy 124.46 147.32)
 		)
 		(stroke
@@ -4115,16 +3813,6 @@
 			(type default)
 		)
 		(uuid "c7c9bbd3-3979-4023-8cf6-be1c48f2e818")
-	)
-	(wire
-		(pts
-			(xy 147.32 45.72) (xy 147.32 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca645e9c-c604-4c93-8569-c2e80d15538a")
 	)
 	(wire
 		(pts
@@ -4148,6 +3836,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 72.39) (xy 101.6 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d17443dd-2cde-4e2d-93c0-5675318275fd")
+	)
+	(wire
+		(pts
 			(xy 58.42 78.74) (xy 58.42 91.44)
 		)
 		(stroke
@@ -4168,7 +3866,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 74.93) (xy 109.22 74.93)
+			(xy 101.6 76.2) (xy 109.22 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4208,16 +3906,6 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 53.34) (xy 132.08 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd8e6bda-da6c-42c2-85e2-3fc435f249b4")
-	)
-	(wire
-		(pts
 			(xy 43.18 149.86) (xy 43.18 152.4)
 		)
 		(stroke
@@ -4228,7 +3916,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 72.39) (xy 109.22 74.93)
+			(xy 109.22 72.39) (xy 109.22 76.2)
 		)
 		(stroke
 			(width 0)
@@ -4245,16 +3933,6 @@
 			(type default)
 		)
 		(uuid "e226b9f1-403b-4bf4-9b91-d088537b4a31")
-	)
-	(wire
-		(pts
-			(xy 142.24 53.34) (xy 147.32 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2d09923-15a7-4200-a676-48849a5895da")
 	)
 	(wire
 		(pts
@@ -4278,6 +3956,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 83.82) (xy 149.86 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e973a4a0-8468-4321-a86d-7e1ae68a501a")
+	)
+	(wire
+		(pts
 			(xy 182.88 60.96) (xy 182.88 38.1)
 		)
 		(stroke
@@ -4288,7 +3976,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 91.44) (xy 101.6 91.44)
+			(xy 101.6 91.44) (xy 149.86 91.44)
 		)
 		(stroke
 			(width 0)
@@ -4367,12 +4055,12 @@
 		(uuid "fd7802f2-6202-4f9b-a00e-da26b7eb6b34")
 	)
 	(label "SW_NODE"
-		(at 120.65 63.5 180)
+		(at 120.65 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "145e40ea-9d27-4f6e-9b2c-2230bffc7502")
 	)
@@ -4407,12 +4095,12 @@
 		(uuid "32dd3ee7-20df-48e8-83a1-1384a9773ff5")
 	)
 	(label "HS_DRV"
-		(at 157.48 53.34 180)
+		(at 119.38 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "3921167a-92ba-4a64-a18e-845ea88cac7c")
 	)
@@ -4437,12 +4125,12 @@
 		(uuid "a06d874d-7f39-4ad4-b2d2-743d2fe31063")
 	)
 	(label "LS_DRV"
-		(at 157.48 76.2 180)
+		(at 119.38 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "a84fb195-61e3-4b83-b881-9da6e29c03f6")
 	)
@@ -5472,276 +5160,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky_Small")
-		(at 139.7 68.58 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005b0e5238")
-		(property "Reference" "D15"
-			(at 139.7 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SS14FL"
-			(at 139.7 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 139.7 68.58 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 68.58 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky diode, small symbol"
-			(at 139.7 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "ON Semiconductor"
-			(at 139.7 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PartNumber" "SS14FL"
-			(at 139.7 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Alternative" ""
-			(at 139.7 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Remarks" "Alternative: Nexperia PMEG4010EGWX"
-			(at 139.7 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C111580"
-			(at 139.7 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "509adef1-f6ee-422c-8d5f-fce949df5fa9")
-		)
-		(pin "2"
-			(uuid "c82a45a6-285f-4883-a651-91bb4814df83")
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058a68dc9"
-					(reference "D15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Schottky_Small")
-		(at 139.7 45.72 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005b0e55ff")
-		(property "Reference" "D14"
-			(at 139.7 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SS14FL"
-			(at 139.7 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 139.7 45.72 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 45.72 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Schottky diode, small symbol"
-			(at 139.7 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "ON Semiconductor"
-			(at 139.7 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PartNumber" "SS14FL"
-			(at 139.7 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Alternative" ""
-			(at 139.7 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Remarks" "Alternative: Nexperia PMEG4010EGWX"
-			(at 139.7 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C111580"
-			(at 139.7 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b9a98383-1728-45c2-a221-d2182c0ec5f6")
-		)
-		(pin "2"
-			(uuid "97cd926a-28e7-42b8-ab3e-bbb525095801")
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058a68dc9"
-					(reference "D14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:D_Small")
 		(at 226.06 124.46 0)
 		(mirror y)
@@ -5907,7 +5325,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0805_2012"
+		(property "Footprint" "LibreSolar:R_0603_1608"
 			(at 243.84 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5990,8 +5408,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 139.7 76.2 90)
-		(mirror x)
+		(at 134.62 78.74 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6001,7 +5418,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005c55ed50")
 		(property "Reference" "R2"
-			(at 139.7 74.422 90)
+			(at 134.62 76.962 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6011,7 +5428,7 @@
 			)
 		)
 		(property "Value" "3R3"
-			(at 139.7 77.978 90)
+			(at 134.62 80.518 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6021,7 +5438,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 139.7 76.2 0)
+			(at 134.62 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6032,7 +5449,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 76.2 0)
+			(at 134.62 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6043,7 +5460,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 139.7 76.2 0)
+			(at 134.62 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6054,7 +5471,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 203.2 -64.77 0)
+			(at 71.12 -62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6065,7 +5482,7 @@
 			)
 		)
 		(property "PartNumber" "RC0603FR-073R3L"
-			(at 203.2 -64.77 0)
+			(at 71.12 -62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6076,7 +5493,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 139.7 76.2 90)
+			(at 134.62 78.74 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6103,8 +5520,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 139.7 53.34 90)
-		(mirror x)
+		(at 134.62 50.8 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6114,7 +5530,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005c56b7e3")
 		(property "Reference" "R1"
-			(at 139.7 51.562 90)
+			(at 134.62 49.022 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6124,7 +5540,7 @@
 			)
 		)
 		(property "Value" "3R3"
-			(at 139.7 55.118 90)
+			(at 134.62 52.578 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6134,7 +5550,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 139.7 53.34 0)
+			(at 134.62 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6145,7 +5561,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 53.34 0)
+			(at 134.62 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6156,7 +5572,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 139.7 53.34 0)
+			(at 134.62 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6167,7 +5583,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 203.2 -87.63 0)
+			(at 71.12 -90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6178,7 +5594,7 @@
 			)
 		)
 		(property "PartNumber" "RC0603FR-073R3L"
-			(at 203.2 -87.63 0)
+			(at 71.12 -90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6189,7 +5605,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 139.7 53.34 90)
+			(at 134.62 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7115,7 +6531,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0805_2012"
+		(property "Footprint" "LibreSolar:R_0603_1608"
 			(at 215.9 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -8022,7 +7438,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5mm"
+		(property "Value" "1mm"
 			(at 168.9862 134.3406 0)
 			(hide yes)
 			(show_name no)
@@ -8034,7 +7450,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 170.18 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -9409,7 +8825,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5mm"
+		(property "Value" "1mm"
 			(at 29.1338 147.0406 0)
 			(hide yes)
 			(show_name no)
@@ -9421,7 +8837,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 27.94 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -9509,7 +8925,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5mm"
+		(property "Value" "1mm"
 			(at 62.1538 167.3606 0)
 			(hide yes)
 			(show_name no)
@@ -9521,7 +8937,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 60.96 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -9609,7 +9025,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5mm"
+		(property "Value" "1mm"
 			(at 218.3638 37.8206 0)
 			(hide yes)
 			(show_name no)
@@ -9621,7 +9037,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 217.17 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9709,7 +9125,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5mm"
+		(property "Value" "1mm"
 			(at 59.6138 63.2206 0)
 			(hide yes)
 			(show_name no)
@@ -9721,7 +9137,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 58.42 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -10010,7 +9426,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5mm"
+		(property "Value" "1mm"
 			(at 209.6262 136.8806 0)
 			(hide yes)
 			(show_name no)
@@ -10022,7 +9438,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 210.82 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -10109,7 +9525,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5mm"
+		(property "Value" "1mm"
 			(at 201.8538 139.9794 0)
 			(hide yes)
 			(show_name no)
@@ -10121,7 +9537,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 200.66 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -10782,8 +10198,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:BSC040N10NS5")
-		(at 124.46 76.2 0)
-		(mirror y)
+		(at 147.32 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10793,7 +10208,7 @@
 		(dnp no)
 		(uuid "58db111b-537a-45fa-9248-6ba7688dba08")
 		(property "Reference" "Q2"
-			(at 118.11 74.9299 0)
+			(at 153.67 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10804,7 +10219,7 @@
 			)
 		)
 		(property "Value" "BSC040N10NS5"
-			(at 118.11 77.4699 0)
+			(at 153.67 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10815,7 +10230,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TDSON-8-1"
-			(at 119.38 78.105 0)
+			(at 152.4 80.645 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10828,7 +10243,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.infineon.com/dgdl/Infineon-BSC040N10NS5-DS-v02_01-EN.pdf?fileId=5546d4624a0bf290014a0fbcee2e6b38"
-			(at 119.38 80.01 0)
+			(at 152.4 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10840,7 +10255,7 @@
 			)
 		)
 		(property "Description" "100A Id, 100V Vds, OptiMOS N-Channel Power MOSFET, 4.0mOhm Ron, Qg (typ) 58.0nC, PG-TDSON-8"
-			(at 124.46 76.2 0)
+			(at 147.32 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10851,7 +10266,7 @@
 			)
 		)
 		(property "Manufacturer" "Infineon"
-			(at 124.46 76.2 0)
+			(at 147.32 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10862,7 +10277,7 @@
 			)
 		)
 		(property "PartNumber" "BSC040N10NS5ATMA1"
-			(at 124.46 76.2 0)
+			(at 147.32 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11054,7 +10469,7 @@
 				)
 			)
 		)
-		(property "Value" "INA299"
+		(property "Value" "INA299A2"
 			(at 143.51 130.048 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11145,7 +10560,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5mm"
+		(property "Value" "1mm"
 			(at 245.1862 72.1106 0)
 			(hide yes)
 			(show_name no)
@@ -11157,7 +10572,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 246.38 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -11350,8 +10765,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:BSC040N10NS5")
-		(at 124.46 53.34 0)
-		(mirror y)
+		(at 147.32 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11361,7 +10775,7 @@
 		(dnp no)
 		(uuid "ebe78f11-32d1-424b-bfe3-5caf318d54dc")
 		(property "Reference" "Q1"
-			(at 118.11 52.0699 0)
+			(at 153.67 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11372,7 +10786,7 @@
 			)
 		)
 		(property "Value" "BSC040N10NS5"
-			(at 118.11 54.6099 0)
+			(at 153.67 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11383,7 +10797,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TDSON-8-1"
-			(at 119.38 55.245 0)
+			(at 152.4 52.705 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11396,7 +10810,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.infineon.com/dgdl/Infineon-BSC040N10NS5-DS-v02_01-EN.pdf?fileId=5546d4624a0bf290014a0fbcee2e6b38"
-			(at 119.38 57.15 0)
+			(at 152.4 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11408,7 +10822,7 @@
 			)
 		)
 		(property "Description" "100A Id, 100V Vds, OptiMOS N-Channel Power MOSFET, 4.0mOhm Ron, Qg (typ) 58.0nC, PG-TDSON-8"
-			(at 124.46 53.34 0)
+			(at 147.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11419,7 +10833,7 @@
 			)
 		)
 		(property "Manufacturer" "Infineon"
-			(at 124.46 53.34 0)
+			(at 147.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11430,7 +10844,7 @@
 			)
 		)
 		(property "PartNumber" "BSC040N10NS5ATMA1"
-			(at 124.46 53.34 0)
+			(at 147.32 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

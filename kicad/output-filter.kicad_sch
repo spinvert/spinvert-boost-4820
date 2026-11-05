@@ -2841,7 +2841,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5mm"
+		(property "Value" "1mm"
 			(at 189.1538 124.1806 0)
 			(hide yes)
 			(show_name no)
@@ -2853,7 +2853,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 187.96 124.46 0)
 			(hide yes)
 			(show_name no)

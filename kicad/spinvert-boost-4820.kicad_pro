@@ -92,10 +92,6 @@
         [
           "courtyards_overlap|129195000|75736052|00000000-0000-0000-0000-00005dd46655|00000000-0000-0000-0000-00006090f613",
           ""
-        ],
-        [
-          "courtyards_overlap|132245000|73785689|00000000-0000-0000-0000-00005d925b90|00000000-0000-0000-0000-00006090f613",
-          ""
         ]
       ],
       "meta": {
@@ -1183,7 +1179,7 @@
       ],
       "filter_string": "",
       "group_symbols": true,
-      "include_excluded_from_bom": false,
+      "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
@@ -1238,7 +1234,7 @@
         "uuid": "57906afd-25cd-47d0-9e1d-a554dc4c709e"
       }
     ],
-    "used_designators": "#FLG3,#PWR2,#PWR4,#PWR6-8,#PWR13,#PWR18-23,#PWR25,#PWR28,#PWR32-38,#PWR40-41,#PWR43,#PWR45,#PWR47,#PWR49-50,#PWR52,#PWR60,#PWR65-70,#PWR93,#PWR95-97,#PWR102-104,C4,C8-9,C17,C22,C24-26,C28,C34-43,C50-55,D1-4,D6-8,D11-13,D17-18,FL1,J4,L4-5,LED1-2,LOGO3,MK5-7,Q1-14,R7,R15-16,R19-22,R25-47,R63,R65-66,RT1,RV2,T1,T11-13,TP5,TP12-15,TP20,U2-3,U5,U8-11",
+    "used_designators": "#FLG3,#PWR2,#PWR4,#PWR6-8,#PWR13,#PWR18-23,#PWR25,#PWR28,#PWR32-38,#PWR40-41,#PWR43,#PWR45,#PWR47,#PWR49-50,#PWR52-55,#PWR60,#PWR65-70,#PWR93,#PWR95-97,#PWR102-104,C4,C8-9,C17,C22,C24-26,C28,C34-43,C50-55,D1-4,D6-8,D11-13,D17-18,FL1,J4,L4-5,LED1-2,LOGO3,MK5-7,Q1-14,R7,R15-16,R19-22,R25-47,R63,R65-66,RT1,RV2,T1,T11-13,TP5,TP12-15,TP20,U2-3,U5,U8-11",
     "variants": []
   },
   "sheets": [

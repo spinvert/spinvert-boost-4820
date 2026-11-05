@@ -4376,7 +4376,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5mm"
+		(property "Value" "1mm"
 			(at 202.0062 53.0606 0)
 			(hide yes)
 			(show_name no)
@@ -4388,7 +4388,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 203.2 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6724,7 +6724,7 @@
 				)
 			)
 		)
-		(property "Value" "1.5mm"
+		(property "Value" "1mm"
 			(at 160.0962 119.1006 0)
 			(hide yes)
 			(show_name no)
@@ -6736,7 +6736,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 161.29 119.38 0)
 			(hide yes)
 			(show_name no)
