@@ -1904,7 +1904,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 167.64 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -1937,7 +1937,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Yageo"
 			(at 49.53 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -1948,7 +1948,7 @@
 				)
 			)
 		)
-		(property "PartNumber" ""
+		(property "PartNumber" "AC0603JRNPO0BN222"
 			(at 49.53 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -1959,7 +1959,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C3868174"
 			(at 167.64 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -1970,7 +1970,7 @@
 				)
 			)
 		)
-		(property "Remarks" ""
+		(property "Remarks" "100V, C0G"
 			(at 167.64 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -2019,7 +2019,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47µF"
+		(property "Value" "150µF"
 			(at 145.542 108.712 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2030,7 +2030,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_8x10.5"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 146.05 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2074,7 +2074,7 @@
 				)
 			)
 		)
-		(property "PartNumber" ""
+		(property "PartNumber" "EEU-FS1K151"
 			(at 242.57 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -2096,7 +2096,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C542117"
 			(at 146.05 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2153,7 +2153,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 171.45 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2208,7 +2208,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C105578"
 			(at 171.45 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -2279,7 +2279,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 127 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2405,7 +2405,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_1210_3225"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 137.16 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2528,7 +2528,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 160.02 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -2583,7 +2583,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C14675"
 			(at 160.02 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -2941,7 +2941,7 @@
 				)
 			)
 		)
-		(property "Value" "L"
+		(property "Value" "22µH"
 			(at 107.95 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2985,6 +2985,28 @@
 			)
 		)
 		(property "PartNumber" "SRP1265A-220M"
+			(at 107.95 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2041465"
+			(at 107.95 91.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
 			(at 107.95 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -3091,6 +3113,17 @@
 			)
 		)
 		(property "PartNumber" "BSC040N10NS5ATMA1"
+			(at 182.88 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C53262891"
 			(at 182.88 121.92 0)
 			(hide yes)
 			(show_name no)

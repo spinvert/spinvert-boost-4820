@@ -1455,7 +1455,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 132.08 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -1532,7 +1532,7 @@
 				)
 			)
 		)
-		(property "Remarks" "CL10B104KC8NNNC"
+		(property "Remarks" "100V, X7R"
 			(at 132.08 60.96 0)
 			(hide yes)
 			(show_name no)

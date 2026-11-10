@@ -8304,7 +8304,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 118.11 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -8370,7 +8370,7 @@
 				)
 			)
 		)
-		(property "Remarks" "CL10B104KC8NNNC"
+		(property "Remarks" "100V, X7R"
 			(at 118.11 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -8429,7 +8429,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 52.07 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -8495,7 +8495,7 @@
 				)
 			)
 		)
-		(property "Remarks" "CL10B104KC8NNNC"
+		(property "Remarks" "100V, X7R"
 			(at 52.07 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -8554,7 +8554,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 62.23 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -8587,7 +8587,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 17.78 309.88 0)
 			(hide yes)
 			(show_name no)
@@ -8598,7 +8598,7 @@
 				)
 			)
 		)
-		(property "PartNumber" ""
+		(property "PartNumber" "CL10A475KP8NNNC"
 			(at 17.78 309.88 0)
 			(hide yes)
 			(show_name no)
@@ -8609,7 +8609,18 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C1705"
+			(at 62.23 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Remarks" "10V, X5R"
 			(at 62.23 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -8668,7 +8679,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 72.39 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -8734,7 +8745,7 @@
 				)
 			)
 		)
-		(property "Remarks" "CL10B104KC8NNNC"
+		(property "Remarks" "100V, X7R"
 			(at 72.39 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -8793,7 +8804,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 82.55 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -8826,7 +8837,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 20.32 309.88 0)
 			(hide yes)
 			(show_name no)
@@ -8837,7 +8848,7 @@
 				)
 			)
 		)
-		(property "PartNumber" ""
+		(property "PartNumber" "CL10A475KP8NNNC"
 			(at 20.32 309.88 0)
 			(hide yes)
 			(show_name no)
@@ -8848,7 +8859,7 @@
 				)
 			)
 		)
-		(property "Remarks" ""
+		(property "Remarks" "10V, X5R"
 			(at -71.12 292.1 0)
 			(hide yes)
 			(show_name no)
@@ -8859,7 +8870,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C1705"
 			(at 82.55 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -9660,7 +9671,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 104.14 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9726,7 +9737,7 @@
 				)
 			)
 		)
-		(property "Remarks" "CL10B104KC8NNNC"
+		(property "Remarks" "100V, X7R"
 			(at 104.14 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9859,7 +9870,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 115.57 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9892,7 +9903,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 53.34 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -9903,7 +9914,7 @@
 				)
 			)
 		)
-		(property "PartNumber" ""
+		(property "PartNumber" "CL10B105KO8NNNC"
 			(at 53.34 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -9914,7 +9925,7 @@
 				)
 			)
 		)
-		(property "Remarks" ""
+		(property "Remarks" "16V, X7R"
 			(at -38.1 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -9925,7 +9936,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C59782"
 			(at 115.57 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -10059,7 +10070,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 240.03 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -10103,7 +10114,7 @@
 				)
 			)
 		)
-		(property "PartNumber" ""
+		(property "PartNumber" "RC0603FR-07100KL"
 			(at 3.81 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -10125,7 +10136,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C14675"
 			(at 240.03 36.83 90)
 			(hide yes)
 			(show_name no)
@@ -10377,6 +10388,17 @@
 				)
 			)
 		)
+		(property "PartNumber" "DMN2005K-7"
+			(at 237.49 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3d2ba549-fee1-4b71-aba7-ba73a8a6bfad")
 		)
@@ -10473,6 +10495,17 @@
 				)
 			)
 		)
+		(property "PartNumber" "DMN2005K-7"
+			(at 237.49 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b2cc4505-7334-477d-b54f-c52afe1745d5")
 		)
@@ -10556,7 +10589,7 @@
 				)
 			)
 		)
-		(property "Alternative" "D3V3XA4B10LP-7, PESD4USB3B-TTSX"
+		(property "Alternative" ""
 			(at 209.55 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -10567,7 +10600,40 @@
 				)
 			)
 		)
-		(property "LCSC" "C1980462"
+		(property "LCSC" "C1981316"
+			(at 209.55 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 209.55 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "ESD224DQAR"
+			(at 209.55 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Remarks" "Alternative: D3V3XA4B10LP-7, PESD4USB3B-TTSX"
 			(at 209.55 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -10904,7 +10970,7 @@
 				)
 			)
 		)
-		(property "Alternative" "D3V3XA4B10LP-7, PESD4USB3B-TTSX"
+		(property "Alternative" ""
 			(at 209.55 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -10915,7 +10981,40 @@
 				)
 			)
 		)
-		(property "LCSC" "C1980462"
+		(property "LCSC" "C1981316"
+			(at 209.55 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 209.55 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "ESD224DQAR"
+			(at 209.55 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Remarks" "Alternative: D3V3XA4B10LP-7, PESD4USB3B-TTSX"
 			(at 209.55 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -11033,6 +11132,17 @@
 			)
 		)
 		(property "LCSC" "C2673443"
+			(at 147.32 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "TMUX1574PWR"
 			(at 147.32 127 0)
 			(hide yes)
 			(show_name no)
@@ -11353,7 +11463,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 33.02 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -11397,7 +11507,7 @@
 				)
 			)
 		)
-		(property "PartNumber" ""
+		(property "PartNumber" "RC0603FR-0710KL"
 			(at -203.2 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -11419,7 +11529,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C98220"
 			(at 33.02 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -11478,7 +11588,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 163.83 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -11544,7 +11654,7 @@
 				)
 			)
 		)
-		(property "Remarks" "CL10B104KC8NNNC"
+		(property "Remarks" "100V, X7R"
 			(at 163.83 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -11702,6 +11812,28 @@
 			)
 		)
 		(property "Description" "STMicroelectronics Arm Cortex-M0+ MCU, 256KB flash, 144KB RAM, 64 MHz, 1.7-3.6V, 42 GPIO, LQFP48"
+			(at 66.04 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5270241"
+			(at 66.04 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "STM32G0B1CCT6"
 			(at 66.04 93.98 0)
 			(hide yes)
 			(show_name no)

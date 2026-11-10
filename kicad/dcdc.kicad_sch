@@ -2649,12 +2649,6 @@
 		(uuid "82759016-5760-41ec-8a07-836e672f459c")
 	)
 	(junction
-		(at 109.22 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8e716cb3-dffa-4097-82b8-947136fac05d")
-	)
-	(junction
 		(at 33.02 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2677,12 +2671,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a8ec2bbb-9673-4163-81f2-b33952ce1ef4")
-	)
-	(junction
-		(at 101.6 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b4088dce-7898-400a-8c13-6a2023469ca7")
 	)
 	(junction
 		(at 190.5 91.44)
@@ -3066,16 +3054,6 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 63.5) (xy 109.22 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31762214-0386-4cea-8ecb-65687f8bf7f9")
-	)
-	(wire
-		(pts
 			(xy 121.92 127) (xy 129.54 127)
 		)
 		(stroke
@@ -3093,16 +3071,6 @@
 			(type default)
 		)
 		(uuid "35b7646c-9fcb-4093-a8ad-49d9df766f66")
-	)
-	(wire
-		(pts
-			(xy 109.22 63.5) (xy 101.6 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37dbeedc-2730-4cba-a80e-116278549898")
 	)
 	(wire
 		(pts
@@ -3346,7 +3314,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 63.5) (xy 109.22 63.5)
+			(xy 101.6 63.5) (xy 149.86 63.5)
 		)
 		(stroke
 			(width 0)
@@ -3866,16 +3834,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 76.2) (xy 109.22 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d780c5e7-2693-485d-bc75-723787cd7c70")
-	)
-	(wire
-		(pts
 			(xy 198.12 124.46) (xy 198.12 127)
 		)
 		(stroke
@@ -3913,16 +3871,6 @@
 			(type default)
 		)
 		(uuid "e0c86f31-d05e-425a-8596-a5a5e89a4aee")
-	)
-	(wire
-		(pts
-			(xy 109.22 72.39) (xy 109.22 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1f60b06-8159-490c-ab67-23af48aa2a3d")
 	)
 	(wire
 		(pts
@@ -4288,7 +4236,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized_Small")
-		(at 203.2 63.5 0)
+		(at 213.36 63.5 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4299,7 +4247,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058a857b0")
 		(property "Reference" "C2"
-			(at 202.565 61.595 0)
+			(at 212.725 61.595 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4309,8 +4257,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "360µF"
-			(at 202.565 65.405 0)
+		(property "Value" "680µF"
+			(at 212.725 65.405 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4320,8 +4268,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_18x17.5"
-			(at 203.2 63.5 0)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D16.0mm_P7.50mm"
+			(at 213.36 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4332,7 +4280,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 63.5 0)
+			(at 213.36 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4343,7 +4291,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, small symbol"
-			(at 203.2 63.5 0)
+			(at 213.36 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4353,8 +4301,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Nichicon"
-			(at 289.56 109.22 0)
+		(property "Manufacturer" "Chemi-Con"
+			(at 299.72 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4364,8 +4312,8 @@
 				)
 			)
 		)
-		(property "PartNumber" "UYA1K361M"
-			(at 289.56 109.22 0)
+		(property "PartNumber" "EKZN800ELL681ML25S"
+			(at 299.72 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4375,8 +4323,8 @@
 				)
 			)
 		)
-		(property "Remarks" "80V, 1.0Arms"
-			(at 304.8 116.84 0)
+		(property "Remarks" "80V, 2.6Arms"
+			(at 314.96 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4386,8 +4334,8 @@
 				)
 			)
 		)
-		(property "LCSC" ""
-			(at 203.2 63.5 0)
+		(property "LCSC" "C1669089"
+			(at 213.36 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4445,7 +4393,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 243.84 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -4511,7 +4459,7 @@
 				)
 			)
 		)
-		(property "Remarks" "CL10B104KC8NNNC"
+		(property "Remarks" "100V, X7R"
 			(at 243.84 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -4539,8 +4487,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 101.6 83.82 0)
-		(mirror y)
+		(at 101.6 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4550,7 +4497,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058ac7446")
 		(property "Reference" "C6"
-			(at 100.965 81.915 0)
+			(at 102.235 67.945 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4561,7 +4508,7 @@
 			)
 		)
 		(property "Value" "2.2nF"
-			(at 100.965 85.725 0)
+			(at 102.235 71.755 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4571,8 +4518,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
-			(at 101.6 83.82 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 101.6 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4583,7 +4530,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 83.82 0)
+			(at 101.6 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4594,7 +4541,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 101.6 93.98 0)
+			(at 101.6 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4605,7 +4552,7 @@
 			)
 		)
 		(property "Remarks" "100V, C0G"
-			(at 99.06 83.82 0)
+			(at 104.14 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4616,7 +4563,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 101.6 83.82 0)
+			(at 101.6 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4627,7 +4574,7 @@
 			)
 		)
 		(property "LCSC" "C3868174"
-			(at 101.6 83.82 0)
+			(at 101.6 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4638,7 +4585,7 @@
 			)
 		)
 		(property "PartNumber" "AC0603JRNPO0BN222"
-			(at 101.6 83.82 0)
+			(at 101.6 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4665,7 +4612,8 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 109.22 69.85 180)
+		(at 101.6 83.82 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4675,7 +4623,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058ac810e")
 		(property "Reference" "R4"
-			(at 110.998 69.85 90)
+			(at 99.822 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4685,7 +4633,7 @@
 			)
 		)
 		(property "Value" "4R7"
-			(at 107.442 69.85 90)
+			(at 103.378 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4694,8 +4642,8 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_1206_3216"
-			(at 109.22 69.85 0)
+		(property "Footprint" "Resistor_SMD:R_1210_3225Metric"
+			(at 101.6 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4706,7 +4654,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 69.85 0)
+			(at 101.6 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4717,7 +4665,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 109.22 69.85 0)
+			(at 101.6 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4727,8 +4675,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
-			(at 281.94 11.43 0)
+		(property "Manufacturer" "Panasonic"
+			(at -71.12 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4738,8 +4686,8 @@
 				)
 			)
 		)
-		(property "PartNumber" "RC1206FR-074R7L"
-			(at 281.94 11.43 0)
+		(property "PartNumber" "ERJ-T14J4R7U"
+			(at -71.12 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4749,8 +4697,19 @@
 				)
 			)
 		)
-		(property "LCSC" "C137258"
-			(at 109.22 69.85 90)
+		(property "LCSC" "C4060607"
+			(at 101.6 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Remarks" "high-pulse"
+			(at 101.6 83.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4941,7 +4900,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 198.12 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -5035,7 +4994,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized_Small")
-		(at 213.36 63.5 0)
+		(at 203.2 63.5 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5046,7 +5005,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000059108f15")
 		(property "Reference" "C1"
-			(at 212.725 61.595 0)
+			(at 202.565 61.595 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5056,8 +5015,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "360µF"
-			(at 212.725 65.405 0)
+		(property "Value" "680µF"
+			(at 202.565 65.405 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5067,8 +5026,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_18x17.5"
-			(at 213.36 63.5 0)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D16.0mm_P7.50mm"
+			(at 203.2 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5079,7 +5038,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 63.5 0)
+			(at 203.2 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5090,7 +5049,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor, small symbol"
-			(at 213.36 63.5 0)
+			(at 203.2 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5100,8 +5059,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Nichicon"
-			(at 299.72 109.22 0)
+		(property "Manufacturer" "Chemi-Con"
+			(at 289.56 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5111,8 +5070,8 @@
 				)
 			)
 		)
-		(property "PartNumber" "UYA1K361M"
-			(at 299.72 109.22 0)
+		(property "PartNumber" "EKZN800ELL681ML25S"
+			(at 289.56 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5122,8 +5081,8 @@
 				)
 			)
 		)
-		(property "Remarks" "80V, 1.0Arms"
-			(at 304.8 116.84 0)
+		(property "Remarks" "80V, 2.6Arms"
+			(at 294.64 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5133,8 +5092,8 @@
 				)
 			)
 		)
-		(property "LCSC" ""
-			(at 213.36 63.5 0)
+		(property "LCSC" "C1669089"
+			(at 203.2 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5191,7 +5150,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 226.06 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -5325,7 +5284,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 243.84 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5369,7 +5328,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "RC0805FR-073R3L"
+		(property "PartNumber" "RC0603FR-073R3L"
 			(at 102.87 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -5380,7 +5339,18 @@
 				)
 			)
 		)
-		(property "LCSC" "C137531"
+		(property "LCSC" "C137725"
+			(at 243.84 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Remarks" "1%"
 			(at 243.84 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -5492,7 +5462,18 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C137725"
+			(at 134.62 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Remarks" "1%"
 			(at 134.62 78.74 90)
 			(hide yes)
 			(show_name no)
@@ -5604,7 +5585,18 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C137725"
+			(at 134.62 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Remarks" "1%"
 			(at 134.62 50.8 90)
 			(hide yes)
 			(show_name no)
@@ -5925,7 +5917,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 43.18 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -6048,7 +6040,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 43.18 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -6171,7 +6163,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 76.2 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -6294,7 +6286,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 76.2 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -6419,7 +6411,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 66.04 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -6463,7 +6455,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "CL10B103KB8NNNC"
+		(property "PartNumber" "CL10B103KC8NNNC"
 			(at -90.17 322.58 0)
 			(hide yes)
 			(show_name no)
@@ -6474,7 +6466,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1589"
+		(property "LCSC" "C84709"
 			(at 66.04 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -6531,7 +6523,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 215.9 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6575,7 +6567,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "RC0805FR-073R3L"
+		(property "PartNumber" "RC0603FR-073R3L"
 			(at 152.4 -16.51 0)
 			(hide yes)
 			(show_name no)
@@ -6586,7 +6578,18 @@
 				)
 			)
 		)
-		(property "LCSC" "C137531"
+		(property "LCSC" "C137725"
+			(at 215.9 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Remarks" "1%"
 			(at 215.9 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -6635,7 +6638,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "160µF"
+		(property "Value" "270µF"
 			(at 57.912 78.232 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6646,7 +6649,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_10x14.3"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 58.42 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6690,7 +6693,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "EEU-FR1V681"
+		(property "PartNumber" "EEU-FS1K271L"
 			(at 154.94 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6701,7 +6704,7 @@
 				)
 			)
 		)
-		(property "Remarks" "35V, 2.18A, 10x20"
+		(property "Remarks" "80V, 1.2Arms"
 			(at 261.62 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -6712,7 +6715,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C542120"
 			(at 58.42 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6761,7 +6764,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7µF"
+		(property "Value" "100nF"
 			(at 174.625 65.405 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6772,7 +6775,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 175.26 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -6805,7 +6808,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Taiyo Yuden"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 281.94 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6816,7 +6819,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "HMK325C7475KN-TE"
+		(property "PartNumber" "CL10B104KC8NNNC"
 			(at 281.94 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6827,7 +6830,7 @@
 				)
 			)
 		)
-		(property "Remarks" "100V, X7S"
+		(property "Remarks" "100V, X7R"
 			(at 287.02 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6849,7 +6852,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C697607"
+		(property "LCSC" "C15725"
 			(at 175.26 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -7260,7 +7263,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 33.02 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -7304,7 +7307,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "CL10B103KB8NNNC"
+		(property "PartNumber" "CL10B103KC8NNNC"
 			(at -152.4 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -7315,7 +7318,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1589"
+		(property "LCSC" "C84709"
 			(at 33.02 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -7549,7 +7552,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 124.46 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -7615,7 +7618,7 @@
 				)
 			)
 		)
-		(property "Remarks" "CL10B104KC8NNNC"
+		(property "Remarks" "100V, X7R"
 			(at 124.46 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -7674,7 +7677,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 160.02 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -7861,7 +7864,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 154.94 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -8285,7 +8288,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 114.3 127 0)
 			(hide yes)
 			(show_name no)
@@ -8409,7 +8412,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 114.3 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -8534,7 +8537,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 121.92 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -8686,118 +8689,6 @@
 			(project "spinvert-boost-4820"
 				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058a68dc9"
 					(reference "#PWR0118")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 101.6 69.85 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005f1d38b7")
-		(property "Reference" "R12"
-			(at 103.378 69.85 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4R7"
-			(at 99.822 69.85 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LibreSolar:R_1206_3216"
-			(at 101.6 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 101.6 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 274.32 11.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PartNumber" "RC1206FR-074R7L"
-			(at 274.32 11.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C137258"
-			(at 101.6 69.85 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0e882e2a-651b-446a-95dc-f1725a70c62c")
-		)
-		(pin "2"
-			(uuid "0433a947-6cd9-4afd-8c4e-91e1a1d08f19")
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058a68dc9"
-					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -9226,7 +9117,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "160µF"
+		(property "Value" "270µF"
 			(at 47.752 78.232 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9237,7 +9128,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_10x14.3"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 48.26 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9281,7 +9172,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "UYA1K161MNJ1MS"
+		(property "PartNumber" "EEU-FS1K271L"
 			(at 144.78 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9292,7 +9183,7 @@
 				)
 			)
 		)
-		(property "Remarks" "80V, 0.65Arms"
+		(property "Remarks" "80V, 1.2Arms"
 			(at 251.46 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -9303,7 +9194,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C542120"
 			(at 48.26 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9634,7 +9525,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 254 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10170,7 +10061,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C406719"
 			(at 254 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -10287,6 +10178,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C53262891"
+			(at 147.32 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "345f0c06-7a4d-4938-ae7f-3768252edc90")
 		)
@@ -10334,7 +10236,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7µF"
+		(property "Value" "1µF"
 			(at 182.245 65.405 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10345,7 +10247,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 182.88 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -10378,7 +10280,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Taiyo Yuden"
+		(property "Manufacturer" ""
 			(at 289.56 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -10389,7 +10291,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "HMK325C7475KN-TE"
+		(property "PartNumber" "CL31B105KCHNNNE"
 			(at 289.56 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -10400,7 +10302,7 @@
 				)
 			)
 		)
-		(property "Remarks" "100V, X7S"
+		(property "Remarks" "100V, X7R"
 			(at 294.64 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -10422,7 +10324,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C697607"
+		(property "LCSC" "C13832"
 			(at 182.88 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -10502,6 +10404,39 @@
 			)
 		)
 		(property "Description" "-2V to 80V, Bi-directional, 650kHz, High-Precision Current Sense Amplifier"
+			(at 139.7 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49262299"
+			(at 139.7 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 139.7 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "INA299A2IDBVR"
 			(at 139.7 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -10671,7 +10606,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 241.3 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -10737,7 +10672,7 @@
 				)
 			)
 		)
-		(property "Remarks" "CL10B104KC8NNNC"
+		(property "Remarks" "100V, X7R"
 			(at 241.3 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -10844,6 +10779,17 @@
 			)
 		)
 		(property "PartNumber" "BSC040N10NS5ATMA1"
+			(at 147.32 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C53262891"
 			(at 147.32 50.8 0)
 			(hide yes)
 			(show_name no)

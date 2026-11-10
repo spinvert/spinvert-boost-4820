@@ -9272,7 +9272,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -9748,7 +9748,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C92145"
 			(at 243.84 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -10332,7 +10332,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C92145"
 			(at 33.02 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -10423,7 +10423,29 @@
 				)
 			)
 		)
-		(property "PartNumber" "SDT30B100D1"
+		(property "PartNumber" "SDT30B100D1-13"
+			(at 196.85 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7357221"
+			(at 196.85 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
 			(at 196.85 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10483,7 +10505,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 40.64 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -10549,7 +10571,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C98220"
 			(at 40.64 167.64 90)
 			(hide yes)
 			(show_name no)
@@ -10985,7 +11007,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 254 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -11153,6 +11175,17 @@
 				)
 			)
 		)
+		(property "PartNumber" "USB4105-GF-A"
+			(at 53.34 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "B8"
 			(uuid "11263925-79bb-4be0-b701-697f399f20d4")
 		)
@@ -11268,6 +11301,39 @@
 			)
 		)
 		(property "Description" "Generic screw terminal 1x03"
+			(at 33.02 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "1714984"
+			(at 33.02 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Phoenix Contact"
+			(at 33.02 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "1714984"
 			(at 33.02 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11428,7 +11494,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 45.72 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -11472,7 +11538,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "CL10B103KB8NNNC"
+		(property "PartNumber" "CL10B103KC8NNNC"
 			(at -110.49 314.96 0)
 			(hide yes)
 			(show_name no)
@@ -11483,7 +11549,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1589"
+		(property "LCSC" "C84709"
 			(at 45.72 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -11614,7 +11680,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 259.08 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -11729,7 +11795,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x03"
+		(property "Value" "MC 1,5/ 3-G-3,81"
 			(at 198.12 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11763,6 +11829,39 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 195.58 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C480530"
+			(at 195.58 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Phoenix Contact"
+			(at 195.58 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "1803280"
 			(at 195.58 129.54 0)
 			(hide yes)
 			(show_name no)

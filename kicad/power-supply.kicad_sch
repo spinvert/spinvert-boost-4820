@@ -3273,7 +3273,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0805_2012"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 205.74 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3398,7 +3398,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0805_2012"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 195.58 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3523,7 +3523,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 149.86 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -3556,7 +3556,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Yageo"
 			(at 205.74 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -3567,7 +3567,7 @@
 				)
 			)
 		)
-		(property "PartNumber" ""
+		(property "PartNumber" "AC0603JRNPO0BN222"
 			(at 205.74 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -3578,7 +3578,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C3868174"
 			(at 149.86 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -3589,7 +3589,7 @@
 				)
 			)
 		)
-		(property "Remarks" ""
+		(property "Remarks" "100V, C0G"
 			(at 149.86 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -3649,7 +3649,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0805_2012"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 83.82 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3775,7 +3775,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_1210_3225"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 101.6 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4061,7 +4061,7 @@
 				)
 			)
 		)
-		(property "Alternative" "Taiyo Yuden LSXND4040TKL101MDG"
+		(property "Alternative" ""
 			(at 170.18 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -4072,7 +4072,7 @@
 				)
 			)
 		)
-		(property "Remarks" ""
+		(property "Remarks" "Alternative: Taiyo Yuden LSXND4040TKL101MDG"
 			(at 170.18 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -4140,7 +4140,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 185.42 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4206,7 +4206,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C114630"
 			(at 185.42 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -4263,7 +4263,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 185.42 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4329,7 +4329,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C114066"
 			(at 185.42 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -4487,7 +4487,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 152.4 127 0)
 			(hide yes)
 			(show_name no)
@@ -4520,7 +4520,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata"
 			(at -2.54 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -4531,7 +4531,7 @@
 				)
 			)
 		)
-		(property "PartNumber" ""
+		(property "PartNumber" "GRM21BR61E106KA73L"
 			(at -2.54 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -4542,7 +4542,7 @@
 				)
 			)
 		)
-		(property "Remarks" ""
+		(property "Remarks" "25V, X5R"
 			(at 154.94 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -4553,7 +4553,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C84416"
 			(at 152.4 127 0)
 			(hide yes)
 			(show_name no)
@@ -4635,6 +4635,39 @@
 			)
 		)
 		(property "Description" "500mA, Synchronous Step-Down Converter With, Adjustable Output Voltage, 4.5-17V Input Voltage, SOT-23-5"
+			(at 121.92 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C83671"
+			(at 121.92 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 121.92 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "TPS560200DBVR"
 			(at 121.92 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4776,7 +4809,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 101.6 127 0)
 			(hide yes)
 			(show_name no)
@@ -4842,7 +4875,7 @@
 				)
 			)
 		)
-		(property "Remarks" "CL10B104KC8NNNC"
+		(property "Remarks" "100V, X7R"
 			(at 101.6 127 0)
 			(hide yes)
 			(show_name no)
@@ -4975,7 +5008,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 144.78 127 0)
 			(hide yes)
 			(show_name no)
@@ -5041,7 +5074,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C114630"
 			(at 144.78 127 90)
 			(hide yes)
 			(show_name no)
@@ -5176,7 +5209,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0805_2012"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 91.44 127 0)
 			(hide yes)
 			(show_name no)
@@ -5373,7 +5406,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 144.78 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -5439,7 +5472,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C114610"
 			(at 144.78 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -5497,7 +5530,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5563,7 +5596,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C123420"
 			(at 165.1 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -5620,7 +5653,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 116.84 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5686,7 +5719,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C163424"
 			(at 116.84 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -5745,7 +5778,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 175.26 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5789,7 +5822,7 @@
 				)
 			)
 		)
-		(property "PartNumber" ""
+		(property "PartNumber" "CL10B332KB8NNNC"
 			(at 231.14 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -5800,7 +5833,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C1613"
 			(at 175.26 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5870,7 +5903,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 162.56 127 0)
 			(hide yes)
 			(show_name no)
@@ -5903,7 +5936,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata"
 			(at 7.62 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -5914,7 +5947,7 @@
 				)
 			)
 		)
-		(property "PartNumber" ""
+		(property "PartNumber" "GRM21BR61E106KA73L"
 			(at 7.62 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -5925,7 +5958,7 @@
 				)
 			)
 		)
-		(property "Remarks" ""
+		(property "Remarks" "25V, X5R"
 			(at 165.1 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -5936,7 +5969,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C84416"
 			(at 162.56 127 0)
 			(hide yes)
 			(show_name no)
@@ -6120,7 +6153,7 @@
 				)
 			)
 		)
-		(property "Alternative" "Taiyo Yuden LSXND4040TKL101MDG"
+		(property "Alternative" ""
 			(at 137.16 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6131,7 +6164,7 @@
 				)
 			)
 		)
-		(property "Remarks" ""
+		(property "Remarks" "Alternative: Taiyo Yuden LSXND4040TKL101MDG"
 			(at 137.16 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6234,6 +6267,28 @@
 			)
 		)
 		(property "PartNumber" "LM5168PDDAR"
+			(at 132.08 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5751958"
+			(at 132.08 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
 			(at 132.08 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6389,7 +6444,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 170.18 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6433,7 +6488,7 @@
 				)
 			)
 		)
-		(property "PartNumber" ""
+		(property "PartNumber" "CL10C151JB8NNNC"
 			(at 52.07 127 0)
 			(hide yes)
 			(show_name no)
@@ -6444,7 +6499,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C37298"
 			(at 170.18 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6455,7 +6510,7 @@
 				)
 			)
 		)
-		(property "Remarks" ""
+		(property "Remarks" "50V, C0G"
 			(at 170.18 71.12 0)
 			(hide yes)
 			(show_name no)

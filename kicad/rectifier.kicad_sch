@@ -3527,6 +3527,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C53100661"
+			(at 50.8 171.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 50.8 171.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9f3b54a8-7f7f-44af-9e62-c8c5df028476")
 		)
@@ -3573,7 +3595,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 60.96 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -3639,7 +3661,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C98220"
 			(at 60.96 119.38 90)
 			(hide yes)
 			(show_name no)
@@ -3698,7 +3720,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 40.64 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3764,7 +3786,7 @@
 				)
 			)
 		)
-		(property "Remarks" "CL10B104KC8NNNC"
+		(property "Remarks" "100V, X7R"
 			(at 40.64 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3882,6 +3904,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C53262891"
+			(at 180.34 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ccc99921-d25e-4856-8f3c-70ff3bd74b19")
 		)
@@ -3975,6 +4008,39 @@
 				)
 			)
 		)
+		(property "LCSC" "C19726"
+			(at 157.48 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ON Semiconductor"
+			(at 157.48 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "BAT54SLT1G"
+			(at 157.48 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "698ee872-e055-47ef-adaf-9e4f83c02eb1")
 		)
@@ -4050,6 +4116,39 @@
 			)
 		)
 		(property "Description" "Ideal Diode Bridge Controller for Low Loss Rectification"
+			(at 101.6 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C43351183"
+			(at 101.6 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 101.6 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "LM74680DRRR"
 			(at 101.6 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4215,7 +4314,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 137.16 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -4281,7 +4380,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C114660"
 			(at 137.16 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -4389,6 +4488,17 @@
 			)
 		)
 		(property "PartNumber" "BSC040N10NS5ATMA1"
+			(at 124.46 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C53262891"
 			(at 124.46 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4533,7 +4643,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 60.96 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4599,7 +4709,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C114660"
 			(at 60.96 109.22 90)
 			(hide yes)
 			(show_name no)
@@ -4656,7 +4766,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 213.36 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -4722,7 +4832,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C114660"
 			(at 213.36 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -4779,7 +4889,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 137.16 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -4845,7 +4955,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C98220"
 			(at 137.16 119.38 90)
 			(hide yes)
 			(show_name no)
@@ -4963,6 +5073,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C53262891"
+			(at 78.74 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "27e758ed-ade9-4373-9480-210664aa6e38")
 		)
@@ -5069,6 +5190,17 @@
 			)
 		)
 		(property "PartNumber" "BSC040N10NS5ATMA1"
+			(at 180.34 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C53262891"
 			(at 180.34 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5213,7 +5345,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 213.36 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -5279,7 +5411,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C98220"
 			(at 213.36 119.38 90)
 			(hide yes)
 			(show_name no)
@@ -5415,7 +5547,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 213.36 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5481,7 +5613,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C114660"
 			(at 213.36 109.22 90)
 			(hide yes)
 			(show_name no)
@@ -5584,6 +5716,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C53100661"
+			(at 71.12 165.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 71.12 165.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0c5bb2f7-2a38-4552-854a-dbe1088f7e72")
 		)
@@ -5630,7 +5784,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 137.16 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5696,7 +5850,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C114660"
 			(at 137.16 109.22 90)
 			(hide yes)
 			(show_name no)
@@ -5832,7 +5986,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 60.96 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -5898,7 +6052,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C114660"
 			(at 60.96 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -5957,7 +6111,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 218.44 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6001,7 +6155,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C84709"
 			(at 218.44 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6012,7 +6166,7 @@
 				)
 			)
 		)
-		(property "PartNumber" ""
+		(property "PartNumber" "CL10B103KC8NNNC"
 			(at 218.44 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6131,6 +6285,17 @@
 			)
 		)
 		(property "PartNumber" "BSC040N10NS5ATMA1"
+			(at 124.46 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C53262891"
 			(at 124.46 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6322,6 +6487,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C53100661"
+			(at 50.8 158.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 50.8 158.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "53662c91-e0b5-48aa-a531-af33e8339b4a")
 		)
@@ -6447,7 +6634,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 223.52 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -6513,7 +6700,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C98220"
 			(at 223.52 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -6631,6 +6818,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C53262891"
+			(at 78.74 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fd1d7229-6db7-438b-ae3c-c60271f11ace")
 		)
@@ -6712,6 +6910,39 @@
 			)
 		)
 		(property "Description" "Ideal Diode Bridge Controller for Low Loss Rectification"
+			(at 203.2 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C43351183"
+			(at 203.2 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 203.2 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "LM74680DRRR"
 			(at 203.2 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6836,6 +7067,39 @@
 				)
 			)
 		)
+		(property "LCSC" "C19726"
+			(at 81.28 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ON Semiconductor"
+			(at 81.28 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "BAT54SLT1G"
+			(at 81.28 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5de02190-8cc7-475c-b34c-b63b80895a7a")
 		)
@@ -6887,7 +7151,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 66.04 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6931,7 +7195,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C84709"
 			(at 66.04 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6942,7 +7206,7 @@
 				)
 			)
 		)
-		(property "PartNumber" ""
+		(property "PartNumber" "CL10B103KC8NNNC"
 			(at 66.04 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7010,7 +7274,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LibreSolar:R_0603_1608"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 223.52 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -7076,7 +7340,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C98220"
 			(at 223.52 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -7171,6 +7435,39 @@
 				)
 			)
 		)
+		(property "LCSC" "C19726"
+			(at 233.68 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ON Semiconductor"
+			(at 233.68 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PartNumber" "BAT54SLT1G"
+			(at 233.68 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5659b036-0e12-41a8-bc3b-88cdcf14b0de")
 		)
@@ -7222,7 +7519,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 243.84 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -7288,7 +7585,7 @@
 				)
 			)
 		)
-		(property "Remarks" "CL10B104KC8NNNC"
+		(property "Remarks" "100V, X7R"
 			(at 243.84 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -7347,7 +7644,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "LibreSolar:C_0603_1608"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 142.24 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7391,7 +7688,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C84709"
 			(at 142.24 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7402,7 +7699,7 @@
 				)
 			)
 		)
-		(property "PartNumber" ""
+		(property "PartNumber" "CL10B103KC8NNNC"
 			(at 142.24 119.38 0)
 			(hide yes)
 			(show_name no)
