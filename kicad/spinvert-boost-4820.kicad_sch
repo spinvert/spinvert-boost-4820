@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Spinvert Boost 4820")
-		(date "2026-10-20")
+		(date "2026-11-11")
 		(rev "0.1.0")
 		(company "Copyright © 2026 Libre Solar Technologies GmbH")
 		(comment 1 "Licensed under CERN-OHL-W version 2")
@@ -7890,9 +7890,13 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Mechanical:MountingHole"
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom no)
@@ -7900,7 +7904,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "H"
-				(at 0 5.08 0)
+				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -7909,8 +7913,8 @@
 					)
 				)
 			)
-			(property "Value" "MountingHole"
-				(at 0 3.175 0)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -7941,7 +7945,7 @@
 					)
 				)
 			)
-			(property "Description" "Mounting Hole without connection"
+			(property "Description" "Mounting Hole with connection"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7963,7 +7967,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "MountingHole*"
+			(property "ki_fp_filters" "MountingHole*Pad*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7974,9 +7978,9 @@
 					)
 				)
 			)
-			(symbol "MountingHole_0_1"
+			(symbol "MountingHole_Pad_0_1"
 				(circle
-					(center 0 0)
+					(center 0 1.27)
 					(radius 1.27)
 					(stroke
 						(width 1.27)
@@ -7984,6 +7988,26 @@
 					)
 					(fill
 						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
 			)
@@ -8368,10 +8392,6 @@
 		(color 0 0 0 0)
 		(uuid "f3ede0d7-f016-42d4-a1de-b095e604c827")
 	)
-	(no_connect
-		(at 68.58 121.92)
-		(uuid "5275bda4-30cb-4859-b56d-219ba02fd2b5")
-	)
 	(wire
 		(pts
 			(xy 185.42 132.08) (xy 185.42 134.62)
@@ -8524,6 +8544,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 121.92) (xy 78.74 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "395e4a59-c843-49d8-8a46-63ac5c000550")
+	)
+	(wire
+		(pts
 			(xy 256.54 125.73) (xy 256.54 128.27)
 		)
 		(stroke
@@ -8571,6 +8601,16 @@
 			(type default)
 		)
 		(uuid "44cf006c-3043-4677-805c-fcfe20ce61de")
+	)
+	(wire
+		(pts
+			(xy 191.77 91.44) (xy 203.2 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e6c8600-c4c1-42cf-abb1-b7036565c229")
 	)
 	(wire
 		(pts
@@ -9112,6 +9152,16 @@
 		)
 		(uuid "13408474-f820-4f39-90e0-1d3fe8ce2f34")
 	)
+	(label "VBUS_USB"
+		(at 191.77 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "14f5be4a-fea4-4546-8f7f-cd31f2afb68d")
+	)
 	(label "LED_GREEN"
 		(at 236.22 158.75 0)
 		(effects
@@ -9121,6 +9171,16 @@
 			(justify left bottom)
 		)
 		(uuid "1b993120-894f-40ba-90cc-102cfb0b9bbf")
+	)
+	(label "VBUS_USB"
+		(at 78.74 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7e9ffec3-6c65-471e-ba05-81efde45cb7b")
 	)
 	(label "LED_RED"
 		(at 236.22 156.21 0)
@@ -9362,294 +9422,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 119.38 173.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-0000595388b0")
-		(property "Reference" "MK1"
-			(at 121.92 172.8216 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Mounting_Hole"
-			(at 121.92 175.133 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 119.38 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 119.38 173.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "+info"
-			(at 119.38 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 119.38 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e"
-					(reference "MK1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 119.38 181.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-000059538a86")
-		(property "Reference" "MK2"
-			(at 121.92 180.4416 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Mounting_Hole"
-			(at 121.92 182.753 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 119.38 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 119.38 181.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "+info"
-			(at 119.38 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 119.38 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e"
-					(reference "MK2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 119.38 189.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-000059538c18")
-		(property "Reference" "MK3"
-			(at 121.92 188.0616 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Mounting_Hole"
-			(at 121.92 190.373 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 119.38 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 119.38 189.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "+info"
-			(at 119.38 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 119.38 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e"
-					(reference "MK3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "LibreSolar:Screw_Terminal_1x02_Large")
 		(at 243.84 58.42 180)
 		(unit 1)
@@ -9776,7 +9548,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 83.82 177.8 0)
+		(at 78.74 173.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9786,7 +9558,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d9cc06f")
 		(property "Reference" "FID1"
-			(at 85.979 176.6316 0)
+			(at 80.899 172.8216 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9797,7 +9569,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 85.979 178.943 0)
+			(at 80.899 175.133 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9808,7 +9580,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:Fiducial_0.7mm"
-			(at 83.82 177.8 0)
+			(at 78.74 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9819,7 +9591,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 177.8 0)
+			(at 78.74 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9830,7 +9602,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 177.8 0)
+			(at 78.74 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9840,7 +9612,7 @@
 			)
 		)
 		(property "Config" "+info"
-			(at 83.82 177.8 0)
+			(at 78.74 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9851,7 +9623,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 83.82 177.8 0)
+			(at 78.74 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9872,7 +9644,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 83.82 185.42 0)
+		(at 78.74 181.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9882,7 +9654,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005d9cc750")
 		(property "Reference" "FID2"
-			(at 85.979 184.2516 0)
+			(at 80.899 180.4416 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9893,7 +9665,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 85.979 186.563 0)
+			(at 80.899 182.753 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9904,7 +9676,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:Fiducial_0.7mm"
-			(at 83.82 185.42 0)
+			(at 78.74 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9915,7 +9687,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 185.42 0)
+			(at 78.74 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9926,7 +9698,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 83.82 185.42 0)
+			(at 78.74 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9936,7 +9708,7 @@
 			)
 		)
 		(property "Config" "+info"
-			(at 83.82 185.42 0)
+			(at 78.74 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9947,7 +9719,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 83.82 185.42 0)
+			(at 78.74 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9967,104 +9739,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 147.32 173.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005de139a4")
-		(property "Reference" "MK4"
-			(at 149.86 172.8216 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Mounting_Hole"
-			(at 149.86 175.133 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
-			(at 147.32 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 147.32 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 147.32 173.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Config" "+info"
-			(at 147.32 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 147.32 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e"
-					(reference "MK4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 96.52 177.8 0)
+		(at 91.44 173.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10074,7 +9750,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005ffcd2a9")
 		(property "Reference" "FID3"
-			(at 98.679 176.6316 0)
+			(at 93.599 172.8216 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10085,7 +9761,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 98.679 178.943 0)
+			(at 93.599 175.133 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10096,7 +9772,7 @@
 			)
 		)
 		(property "Footprint" "LibreSolar:Fiducial_0.7mm"
-			(at 96.52 177.8 0)
+			(at 91.44 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10107,7 +9783,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 177.8 0)
+			(at 91.44 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10118,7 +9794,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 96.52 177.8 0)
+			(at 91.44 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10128,7 +9804,7 @@
 			)
 		)
 		(property "Config" "+info"
-			(at 96.52 177.8 0)
+			(at 91.44 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10139,7 +9815,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 96.52 177.8 0)
+			(at 91.44 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10153,6 +9829,85 @@
 			(project "spinvert-boost-4820"
 				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e"
 					(reference "FID3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 116.84 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "08a11c32-24a1-4d22-a393-3155a2e00204")
+		(property "Reference" "H1"
+			(at 119.38 168.9099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 119.38 171.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 116.84 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 116.84 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6286108-f8b8-43ef-a8dd-a593c8dbd183")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e"
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -10229,6 +9984,80 @@
 			(project "spinvert-boost-4820"
 				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e"
 					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 116.84 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "167ceafc-247d-4e15-9018-a27d9b4de469")
+		(property "Reference" "#PWR056"
+			(at 116.84 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 116.84 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 116.84 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d5353b79-bc38-47cf-bc36-ab4deafa5122")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e"
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -10760,7 +10589,7 @@
 				)
 			)
 		)
-		(property "Remarks" "Alternative: Vishay VLMKG3400-GS08"
+		(property "Remarks" "Alternative: Vishay VLMKG3400-GS08 or XL-3528SURUGC-FJ"
 			(at 256.54 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -10798,6 +10627,80 @@
 			(project "spinvert-boost-4820"
 				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e"
 					(reference "LED1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 143.51 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5216205e-956b-422e-96f9-d44b160df337")
+		(property "Reference" "#PWR071"
+			(at 143.51 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 143.51 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 143.51 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0989846e-32f9-4921-956e-017955664f72")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e"
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -11311,7 +11214,7 @@
 				)
 			)
 		)
-		(property "LCSC" "1714984"
+		(property "LCSC" "C92146"
 			(at 33.02 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11357,6 +11260,233 @@
 			(project "spinvert-boost-4820"
 				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e"
 					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 116.84 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a3fba19c-9104-4a95-82de-75271f0c8fe5")
+		(property "Reference" "#PWR073"
+			(at 116.84 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 116.84 191.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 116.84 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8073aeeb-2151-4f90-a0e9-4c364e05fae2")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e"
+					(reference "#PWR073")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 142.24 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a6c4106d-69c2-4abb-9f49-1bcc02eab9d2")
+		(property "Reference" "#PWR072"
+			(at 142.24 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 142.24 191.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 142.24 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 142.24 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0d79d7c7-78e3-4237-9cef-2ead001e9a12")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e"
+					(reference "#PWR072")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 116.84 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bfc9ea04-88ac-45d8-98a2-3375efce9e63")
+		(property "Reference" "H3"
+			(at 119.38 182.8799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 119.38 185.4199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 116.84 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 116.84 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e8f0484b-5597-4ea2-85e7-fd70075946ad")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -11576,6 +11706,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 142.24 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e1642c37-c1ac-4faa-bf1a-e0dd24569e6c")
+		(property "Reference" "H4"
+			(at 144.78 182.8799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 144.78 185.4199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 142.24 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 142.24 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c3708535-4152-4fa7-a445-5b0ae7a9f4c8")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 185.42 134.62 0)
 		(unit 1)
@@ -11767,6 +11976,85 @@
 			(project "spinvert-boost-4820"
 				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e"
 					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 143.51 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f81140cc-694f-4ec6-b2a6-38e84f47119f")
+		(property "Reference" "H2"
+			(at 146.05 168.9099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 146.05 171.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 143.51 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 143.51 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a1bba677-ddbb-4680-8291-06d34bb09e34")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e"
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -12408,7 +12696,7 @@
 	)
 	(sheet
 		(at 203.2 81.28)
-		(size 25.4 12.7)
+		(size 25.4 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -12434,7 +12722,7 @@
 			)
 		)
 		(property "Sheetfile" "power-supply.kicad_sch"
-			(at 203.2 94.5646 0)
+			(at 203.2 97.1046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12447,6 +12735,16 @@
 		(pin "HV+" input
 			(at 203.2 86.36 180)
 			(uuid "7677a43c-fba2-4d1b-a07f-83f28fc4818a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBUS_USB" input
+			(at 203.2 91.44 180)
+			(uuid "1aaafba9-f4dd-4284-a05b-26f7afd70e6b")
 			(effects
 				(font
 					(size 1.27 1.27)

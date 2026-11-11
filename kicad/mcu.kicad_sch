@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Spinvert Boost 4820")
-		(date "2026-10-20")
+		(date "2026-11-11")
 		(rev "0.1.0")
 		(company "Copyright © 2026 Libre Solar Technologies GmbH")
 		(comment 1 "Licensed under CERN-OHL-W version 2")
@@ -1513,7 +1513,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x02"
+		(symbol "Connector_Generic:Conn_01x07"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -1524,7 +1524,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 2.54 0)
+				(at 0 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1533,8 +1533,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x02"
-				(at 0 -5.08 0)
+			(property "Value" "Conn_01x07"
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1565,7 +1565,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1598,16 +1598,49 @@
 					)
 				)
 			)
-			(symbol "Conn_01x02_1_1"
+			(symbol "Conn_01x07_1_1"
 				(rectangle
-					(start -1.27 1.27)
-					(end 1.27 -3.81)
+					(start -1.27 8.89)
+					(end 1.27 -8.89)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 7.747)
+					(end 0 7.493)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(rectangle
@@ -1632,8 +1665,30 @@
 						(type none)
 					)
 				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at -5.08 7.62 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -1651,7 +1706,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at -5.08 5.08 0)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -1661,6 +1716,96 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2259,186 +2404,6 @@
 						)
 					)
 					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "LibreSolar:ST_Nucleo_SWD_5p"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "ST_Nucleo_SWD_5p"
-				(at 0 -8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
-				(at 0 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 0.762 0.762)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 3.81 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Description" "STM32 Nucleo Board SWD connector (5 pins w/o SWO)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "stm32 nucleo swd"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "ST_Nucleo_SWD_5p_0_1"
-				(rectangle
-					(start -5.08 7.62)
-					(end 5.08 -7.62)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "ST_Nucleo_SWD_5p_1_1"
-				(pin passive line
-					(at -7.62 5.08 0)
-					(length 2.54)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "SWCLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "SWDIO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -5.08 0)
-					(length 2.54)
-					(name "NRST"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5221,7 +5186,7 @@
 	)
 	(text "STM Nucleo SWD\nand USART"
 		(exclude_from_sim no)
-		(at 203.2 36.83 0)
+		(at 201.676 43.18 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -6118,7 +6083,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 54.61) (xy 172.72 57.15)
+			(xy 172.72 60.96) (xy 172.72 63.5)
 		)
 		(stroke
 			(width 0)
@@ -6148,7 +6113,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 52.07) (xy 175.26 52.07)
+			(xy 190.5 58.42) (xy 177.8 58.42)
 		)
 		(stroke
 			(width 0)
@@ -6198,7 +6163,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 77.47) (xy 185.42 77.47)
+			(xy 177.8 71.12) (xy 190.5 71.12)
 		)
 		(stroke
 			(width 0)
@@ -6348,7 +6313,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 57.15) (xy 175.26 57.15)
+			(xy 190.5 63.5) (xy 177.8 63.5)
 		)
 		(stroke
 			(width 0)
@@ -6358,7 +6323,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 74.93) (xy 185.42 74.93)
+			(xy 177.8 68.58) (xy 190.5 68.58)
 		)
 		(stroke
 			(width 0)
@@ -6488,7 +6453,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 54.61) (xy 172.72 54.61)
+			(xy 172.72 60.96) (xy 190.5 60.96)
 		)
 		(stroke
 			(width 0)
@@ -6528,7 +6493,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 48.26) (xy 172.72 49.53)
+			(xy 172.72 53.34) (xy 172.72 55.88)
 		)
 		(stroke
 			(width 0)
@@ -6548,7 +6513,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 59.69) (xy 175.26 59.69)
+			(xy 190.5 66.04) (xy 177.8 66.04)
 		)
 		(stroke
 			(width 0)
@@ -6638,7 +6603,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 49.53) (xy 182.88 49.53)
+			(xy 172.72 55.88) (xy 190.5 55.88)
 		)
 		(stroke
 			(width 0)
@@ -6697,7 +6662,7 @@
 		(uuid "0ba834ff-f253-4990-8d20-11dc39bcc08b")
 	)
 	(label "SWCLK"
-		(at 175.26 52.07 0)
+		(at 177.8 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6947,7 +6912,7 @@
 		(uuid "8b7418aa-ecac-4c5b-a725-16071b1b98e7")
 	)
 	(label "USART1_RX"
-		(at 172.72 77.47 0)
+		(at 177.8 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7127,7 +7092,7 @@
 		(uuid "cfd2b6b0-caaa-4450-9919-7d47fccf069f")
 	)
 	(label "USART1_TX"
-		(at 172.72 74.93 0)
+		(at 177.8 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7167,7 +7132,7 @@
 		(uuid "e2a54e97-c0dd-4a9b-be45-ee81c79ea2fc")
 	)
 	(label "~{RESET}"
-		(at 175.26 59.69 0)
+		(at 177.8 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7227,7 +7192,7 @@
 		(uuid "f42eaff5-d353-4733-8845-54fd774186fa")
 	)
 	(label "SWDIO"
-		(at 175.26 57.15 0)
+		(at 177.8 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8898,7 +8863,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 172.72 57.15 0)
+		(at 172.72 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8908,7 +8873,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c29fc4")
 		(property "Reference" "#PWR030"
-			(at 172.72 63.5 0)
+			(at 172.72 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8919,7 +8884,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 172.72 60.96 0)
+			(at 172.72 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8929,7 +8894,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 172.72 57.15 0)
+			(at 172.72 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8939,7 +8904,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 57.15 0)
+			(at 172.72 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8949,7 +8914,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 172.72 57.15 0)
+			(at 172.72 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8972,7 +8937,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 172.72 48.26 0)
+		(at 172.72 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8982,7 +8947,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c2a17e")
 		(property "Reference" "#PWR031"
-			(at 172.72 52.07 0)
+			(at 172.72 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8993,7 +8958,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 172.72 44.704 0)
+			(at 172.72 49.784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9003,7 +8968,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 172.72 48.26 0)
+			(at 172.72 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9013,7 +8978,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 48.26 0)
+			(at 172.72 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9023,7 +8988,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 172.72 48.26 0)
+			(at 172.72 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9039,242 +9004,6 @@
 			(project "spinvert-boost-4820"
 				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058a68dcb"
 					(reference "#PWR031")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LibreSolar:ST_Nucleo_SWD_5p")
-		(at 190.5 54.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "00000000-0000-0000-0000-000058c4b6a9")
-		(property "Reference" "SWD1"
-			(at 185.42 44.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "ST_Nucleo_SWD"
-			(at 185.42 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
-			(at 190.5 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 194.31 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Description" "STM32 Nucleo Board SWD connector (5 pins w/o SWO)"
-			(at 190.5 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "any"
-			(at 190.5 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PartNumber" "Pin header 1x5, 2.54mm pitch"
-			(at 190.5 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 190.5 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0e3ea2a3-db56-4e96-a103-93e3c5751cfb")
-		)
-		(pin "2"
-			(uuid "4b165e0f-4dba-490a-b122-882284a01aaf")
-		)
-		(pin "3"
-			(uuid "54081f59-0379-43bd-9e3a-a1eb9440c546")
-		)
-		(pin "4"
-			(uuid "11acc479-eaef-4117-992b-03727df88632")
-		)
-		(pin "5"
-			(uuid "86b90777-eae4-4fbe-957d-7d8689b082ff")
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058a68dcb"
-					(reference "SWD1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 190.5 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "00000000-0000-0000-0000-000058c4c05c")
-		(property "Reference" "P1"
-			(at 193.04 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "CONN_01X02"
-			(at 193.04 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 190.5 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 190.5 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 190.5 74.93 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "any"
-			(at 190.5 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PartNumber" "Pin header 1x5, 2.54mm pitch"
-			(at 190.5 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" ""
-			(at 190.5 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f4140f6f-a4e6-4e4a-b124-5b7a898351ba")
-		)
-		(pin "2"
-			(uuid "57012d8b-c8eb-4ea2-b994-cfb5ef5b41ef")
-		)
-		(instances
-			(project "spinvert-boost-4820"
-				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058a68dcb"
-					(reference "P1")
 					(unit 1)
 				)
 			)
@@ -10684,6 +10413,114 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x07")
+		(at 195.58 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "41211bc7-1f5b-47fa-a62d-0e12d977dea2")
+		(property "Reference" "J5"
+			(at 198.12 62.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x07"
+			(at 198.12 64.7699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical_SMD_Pin1Right"
+			(at 195.58 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 195.58 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2883804"
+			(at 195.58 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "f2a928b8-4f70-4685-bab0-6f7ae5f7a2ee")
+		)
+		(pin "6"
+			(uuid "b37cda37-a435-435c-a9bc-822a396fd971")
+		)
+		(pin "2"
+			(uuid "9572248b-a461-4e53-a2fa-a31d80c08e67")
+		)
+		(pin "1"
+			(uuid "96eebc4a-5bfe-4d6d-b41f-490f88b89ee7")
+		)
+		(pin "3"
+			(uuid "f217269a-698b-4e7a-957a-63d597e6ef88")
+		)
+		(pin "4"
+			(uuid "c95ecce6-142e-4477-8d69-23c72fdf7ee6")
+		)
+		(pin "7"
+			(uuid "d3d79dac-8542-4fb5-9f7d-177e809eb858")
+		)
+		(instances
+			(project "spinvert-boost-4820"
+				(path "/57906afd-25cd-47d0-9e1d-a554dc4c709e/00000000-0000-0000-0000-000058a68dcb"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 209.55 158.75 0)
 		(unit 1)
@@ -11833,7 +11670,18 @@
 				)
 			)
 		)
-		(property "PartNumber" "STM32G0B1CCT6"
+		(property "PartNumber" "STM32G0B1CCT6N"
+			(at 66.04 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Remarks" "LCSC number for variant without N (but should be compatible)"
 			(at 66.04 93.98 0)
 			(hide yes)
 			(show_name no)

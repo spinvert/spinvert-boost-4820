@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Spinvert Boost 4820")
-		(date "2026-10-20")
+		(date "2026-11-11")
 		(rev "0.1.0")
 		(company "Copyright © 2026 Libre Solar Technologies GmbH")
 		(comment 1 "Licensed under CERN-OHL-W version 2")
@@ -4740,7 +4740,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -4841,7 +4841,18 @@
 				)
 			)
 		)
-		(property "Alternative" "FXL2213-470-M"
+		(property "Alternative" ""
+			(at 92.71 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Remarks" "Alternative: FXL2213-470-M"
 			(at 92.71 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -6638,7 +6649,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "270µF"
+		(property "Value" "220µF"
 			(at 57.912 78.232 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6693,7 +6704,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "EEU-FS1K271L"
+		(property "PartNumber" "EEU-FS1K221"
 			(at 154.94 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6704,7 +6715,7 @@
 				)
 			)
 		)
-		(property "Remarks" "80V, 1.2Arms"
+		(property "Remarks" "80V, 1.12Arms"
 			(at 261.62 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -6715,7 +6726,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C542120"
+		(property "LCSC" "C407984"
 			(at 58.42 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9117,7 +9128,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "270µF"
+		(property "Value" "220µF"
 			(at 47.752 78.232 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9172,7 +9183,7 @@
 				)
 			)
 		)
-		(property "PartNumber" "EEU-FS1K271L"
+		(property "PartNumber" "EEU-FS1K221"
 			(at 144.78 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -9183,7 +9194,7 @@
 				)
 			)
 		)
-		(property "Remarks" "80V, 1.2Arms"
+		(property "Remarks" "80V, 1.12Arms"
 			(at 251.46 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -9194,7 +9205,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C542120"
+		(property "LCSC" "C407984"
 			(at 48.26 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9982,7 +9993,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
