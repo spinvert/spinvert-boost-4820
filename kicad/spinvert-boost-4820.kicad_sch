@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Spinvert Boost 4820")
-		(date "2026-10-20")
+		(date "2026-11-11")
 		(rev "0.1.0")
 		(company "Copyright © 2026 Libre Solar Technologies GmbH")
 		(comment 1 "Licensed under CERN-OHL-W version 2")
@@ -8368,10 +8368,6 @@
 		(color 0 0 0 0)
 		(uuid "f3ede0d7-f016-42d4-a1de-b095e604c827")
 	)
-	(no_connect
-		(at 68.58 121.92)
-		(uuid "5275bda4-30cb-4859-b56d-219ba02fd2b5")
-	)
 	(wire
 		(pts
 			(xy 185.42 132.08) (xy 185.42 134.62)
@@ -8524,6 +8520,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 121.92) (xy 78.74 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "395e4a59-c843-49d8-8a46-63ac5c000550")
+	)
+	(wire
+		(pts
 			(xy 256.54 125.73) (xy 256.54 128.27)
 		)
 		(stroke
@@ -8571,6 +8577,16 @@
 			(type default)
 		)
 		(uuid "44cf006c-3043-4677-805c-fcfe20ce61de")
+	)
+	(wire
+		(pts
+			(xy 191.77 91.44) (xy 203.2 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e6c8600-c4c1-42cf-abb1-b7036565c229")
 	)
 	(wire
 		(pts
@@ -9112,6 +9128,16 @@
 		)
 		(uuid "13408474-f820-4f39-90e0-1d3fe8ce2f34")
 	)
+	(label "VBUS_USB"
+		(at 191.77 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "14f5be4a-fea4-4546-8f7f-cd31f2afb68d")
+	)
 	(label "LED_GREEN"
 		(at 236.22 158.75 0)
 		(effects
@@ -9121,6 +9147,16 @@
 			(justify left bottom)
 		)
 		(uuid "1b993120-894f-40ba-90cc-102cfb0b9bbf")
+	)
+	(label "VBUS_USB"
+		(at 78.74 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7e9ffec3-6c65-471e-ba05-81efde45cb7b")
 	)
 	(label "LED_RED"
 		(at 236.22 156.21 0)
@@ -11311,7 +11347,7 @@
 				)
 			)
 		)
-		(property "LCSC" "1714984"
+		(property "LCSC" "C92146"
 			(at 33.02 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -12408,7 +12444,7 @@
 	)
 	(sheet
 		(at 203.2 81.28)
-		(size 25.4 12.7)
+		(size 25.4 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -12434,7 +12470,7 @@
 			)
 		)
 		(property "Sheetfile" "power-supply.kicad_sch"
-			(at 203.2 94.5646 0)
+			(at 203.2 97.1046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12447,6 +12483,16 @@
 		(pin "HV+" input
 			(at 203.2 86.36 180)
 			(uuid "7677a43c-fba2-4d1b-a07f-83f28fc4818a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBUS_USB" input
+			(at 203.2 91.44 180)
+			(uuid "1aaafba9-f4dd-4284-a05b-26f7afd70e6b")
 			(effects
 				(font
 					(size 1.27 1.27)

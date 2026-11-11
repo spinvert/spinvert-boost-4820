@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Spinvert Boost 4820")
-		(date "2026-10-20")
+		(date "2026-11-11")
 		(rev "0.1.0")
 		(company "Copyright © 2026 Libre Solar Technologies GmbH")
 		(comment 1 "Licensed under CERN-OHL-W version 2")
