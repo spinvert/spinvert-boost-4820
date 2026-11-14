@@ -1,0 +1,7 @@
+# Render outputs (render.sh), only the scripts and docs are tracked
+*.png
+*.jpg
+*.webp
+*.glb
+*.blend
+*.blend1

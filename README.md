@@ -40,6 +40,8 @@ generator ------->| rectification|  |  |  (10 A @ 48 V)  |  |        (48 V)
 
 The schematic and PCB are designed with KiCad and can be found in the [kicad](kicad) folder.
 
+3D renderings of the assembled PCB can be created with the scripts in the [renders](renders) folder.
+
 ## Firmware
 
 This hardware will be supported by the generic Libre Solar Charge Controller Firmware. Work on support for this board is currently in progress.
