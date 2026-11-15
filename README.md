@@ -6,6 +6,8 @@ Active Rectifier and Boost Converter with 48 V output for Wind/Hydro/Pedal Gener
 
 **Very early development stage, major issues expected.**
 
+![Spinvert Boost 4820 PCB, top view](images/spinvert-boost-4820-top.webp)
+
 This project is based on the Libre Solar MPPT charge controllers. Its main purpose is to improve the performance of small wind turbines at low wind speeds. This is achieved by active rectification followed by a DC/DC boost stage.
 
 Even though the design is optimized for small wind turbines, it is suitable for any 3-phase permanent magnet generator, e.g. in micro hydro power plants or pedal power generators.
